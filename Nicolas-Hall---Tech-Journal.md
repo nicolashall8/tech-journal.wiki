@@ -1,1 +1,3 @@
-Welcome to the tech-journal wiki!
+# Tech Journal Home Page
+
+*[[SYS-255-03]]
