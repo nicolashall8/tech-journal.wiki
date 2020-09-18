@@ -19,3 +19,26 @@ _Active Directory Users and Computers_ - can manage users and computers on the s
 
 ### New Commands Used: 
 * nslookup - query's the DNS in order to get the domain name or IP address mapping (name server lookup) 
+
+### How to add host:
+1. Go on server manager
+2. Scroll down to DNS on the left side
+3. Right click on the AD01 workstation
+4. Click DNS Manager
+5. Go to 'Forward Lookup Zones' folder
+6. Find name.local and right click on it
+7. Choose New Host (A or AAAA)
+
+### Adding users: 
+1. Active Directory Users and Computers app
+2. Find 'Users' folder
+3. Right click inside that folder and choose 'New' -> 'User'
+4. Set parameters & privilege's (by adding to admin group or not)
+
+### How to change computer's hostname / add to domain: 
+1. Control Panel
+2. System Properties 
+3. Computer Name / Domain Changes
+
+ 
+
