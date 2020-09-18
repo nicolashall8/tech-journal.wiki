@@ -1,2 +1,5 @@
-Welcome to the tech-journal wiki!
+# Nicolas Hall Tech Journal
 
+***
+
+*[[SYS-255-03]]
