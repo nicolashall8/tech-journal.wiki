@@ -10,12 +10,12 @@ This DNS was setup on a Windows Server 2019 VM.
 4. Click on IPv4
 
 ### Important Apps Used: 
-Server Manager - can manage local and remote Windows servers 
+_Server Manager_ - can manage local and remote Windows servers 
 * adding roles and features
 * adding hosts to the DNS
 * creating domain users
 
-Active Directory Users and Computers - can manage users and computers on the server
+_Active Directory Users and Computers_ - can manage users and computers on the server
 
 ### New Commands Used: 
 * nslookup - query's the DNS in order to get the domain name or IP address mapping (name server lookup) 
