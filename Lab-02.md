@@ -17,5 +17,5 @@ Server Manager - can manage local and remote Windows servers
 
 Active Directory Users and Computers - can manage users and computers on the server
 
-New Commands Used: 
+### New Commands Used: 
 * nslookup - query's the DNS in order to get the domain name or IP address mapping (name server lookup) 
