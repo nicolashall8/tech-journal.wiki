@@ -1,4 +1,4 @@
-# Nicolas Hall - Tech Journal
+# Nicolas Hall's Tech Journal
 
 ***
 
