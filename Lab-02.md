@@ -1,16 +1,21 @@
-# DNS + ADDS Role
+## DNS + ADDS Role
 
-Set the following:
-* IP Address:  10.0.5.5
-* Netmask: 255.255.255.0
-* Gateway 10.0.5.2 (Make sure fw01 is running).
-* DNS 10.0.5.2
+The goal for this lab was to setup a DNS so that I can use hostnames instead of IP addresses. 
+This DNS was setup on a Windows Server 2019 VM. 
 
-To do this 
--> Go to change adapter settings -> Click on the adapter you’re using -> Click on properties 
--> Click on Internet Protocol v4
+### How to change IP address, subnet mask, gateway and DNS : 
+1. Go to 'change adapter settings'
+2. Click on the adapter being used
+3. Click on 'properties' 
+4. Click on IPv4
 
+### Important Apps Used: 
+Server Manager - can manage local and remote Windows servers 
+* adding roles and features
+* adding hosts to the DNS
+* creating domain users
 
-***
+Active Directory Users and Computers - can manage users and computers on the server
 
-* Changed network adapters to WAN or LAN via virtual hardware settings
+New Commands Used: 
+* nslookup - query's the DNS in order to get the domain name or IP address mapping (name server lookup) 
