@@ -54,9 +54,12 @@ DHCP comes as a **client** and a **server**
 4. Right click and select New Host(A or AAAA)
 6. Once name and IP address is filled out make sure to check off "create PTR record" 
 
-### Using nmtui
-* Edit a connection - allows you to fill in network configurations (IP address, default gateway, DNS, search domains) 
-* Make sure "Automatically Connect" is checked in the Edit a connection settings
-* Set system hostname - change the hostname
+How to setup a static IP address in Cent OS: 
+1. nmtui - brings up the GUI for configuring network addresses
+2. Hit enter on "Edit a connection"
+3. Choose the connection, in this case it's "ens192"
+4. Change IPv4 configuration from "Automatic" to "Manual"
+5. Next, click "show" on IPv4 configuration
+6. Enter in the static IP address
 
 
