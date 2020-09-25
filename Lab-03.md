@@ -16,6 +16,10 @@ The goal for this lab was to become more familiar with using Linux. Specifically
 * _groups_ - shows the groups the user is assigned to
 * _history | head -n 10_ - shows last 10 commands used
 * _cat_ - opens a file in a directory
+* _whoami_ - shows user logged in
+* _nmtui_ - application that allows you to configure dhcp01 network settings
+* _ssh_ - allows for remote access into linux systems
+     ssh nicolas@dhcp01-nicolas
 
 ### How to add a DNS record
 1. Go to Server Manager
@@ -23,3 +27,5 @@ The goal for this lab was to become more familiar with using Linux. Specifically
 3. Navigate through the folders to Forward Lookup Zones\nicolas.local
 4. Right click and select New Host(A or AAAA)
 6. Once name and IP address is filled out make sure to check off "create PTR record" 
+
+
