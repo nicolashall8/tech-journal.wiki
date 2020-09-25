@@ -2,6 +2,23 @@
 
 The goal for this lab was to become more familiar with using Linux. Specifically, the distribution CentOS. One of the main parts to the lab was doing network configuration for dhcp01. 
 
+### What is DHCP?
+DHCP stands for Dynamic Host Configuration Protocol
+
+DHCP operates on UDP ports 68 (for client) and 67 (for server)
+
+**It's job is to:**
+* Assign unique IP addresses to hosts
+* Provides other network addresses like the DNS address, default gateway and subnet mask
+
+DHCP comes as a **client** and a **server**
+
+**There are four DHCP types: **
+_DHCPDiscover_ - Looks for a DHCP server
+_DHCPOffer_ - The DHCP server offers an address
+_DHCPRequest_ - The host requests to least the address
+_DHCPACK_ - DHCP server sends the IP addresses to the host
+
 ### Linux Commands Used: 
 * _ifconfig_ - shows network interface configuration
 * _pwd_ - shows the present working directory
