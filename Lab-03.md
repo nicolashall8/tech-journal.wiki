@@ -54,7 +54,7 @@ DHCP comes as a **client** and a **server**
 4. Right click and select New Host(A or AAAA)
 6. Once name and IP address is filled out make sure to check off "create PTR record" 
 
-How to setup a static IP address in Cent OS: 
+### How to setup a static IP address in Cent OS: 
 1. nmtui - brings up the GUI for configuring network addresses
 2. Hit enter on "Edit a connection"
 3. Choose the connection, in this case it's "ens192"
