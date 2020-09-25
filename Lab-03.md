@@ -1,8 +1,9 @@
 # Linux Configuration
 
-The goal for this lab was to become more familiar with using Linux. Specifically, the distribution CentOS. 
+The goal for this lab was to become more familiar with using Linux. Specifically, the distribution CentOS. One of the main parts to the lab was doing network configuration for dhcp01. 
 
 ### Linux Commands Used: 
+* _ifconfig_ - shows network interface configuration
 * _pwd_ - shows the present working directory
 * _cd_ - change directory
 
@@ -35,5 +36,10 @@ The goal for this lab was to become more familiar with using Linux. Specifically
 3. Navigate through the folders to Forward Lookup Zones\nicolas.local
 4. Right click and select New Host(A or AAAA)
 6. Once name and IP address is filled out make sure to check off "create PTR record" 
+
+### Using nmtui
+* Edit a connection - allows you to fill in network configurations (IP address, default gateway, DNS, search domains) 
+* Make sure "Automatically Connect" is checked in the Edit a connection settings
+* Set system hostname - change the hostname
 
 
