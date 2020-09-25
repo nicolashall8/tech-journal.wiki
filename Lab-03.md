@@ -3,8 +3,8 @@
 The goal for this lab was to become more familiar with using Linux. Specifically, the distribution CentOS. 
 
 ### Linux Commands Used: 
-* pwd - shows the present working directory
-* cd - change directory
+* _pwd_ - shows the present working directory
+* _cd_ - change directory
      cd .. - move around directories
      cd ~ - moves to home directory
 * ls - lists files in a directory 
