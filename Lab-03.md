@@ -8,8 +8,11 @@ The goal for this lab was to become more familiar with using Linux. Specifically
      _cd .._ - move around directories
      _cd ~_ - moves to home directory
 * _ls_ - lists files in a directory 
-    >  _ls -l_ - shows a long list
-    > _ls -la_ - shows hidden files in a directory
+
+     _ls -l_ - shows a long list
+
+     _ls -la_ - shows hidden files in a directory
+
 * _man hier_ - manual page that shows each directory in the file hierarchy
 * _mkdir_ - create a directory
 * _sudo_- grants temporary root privilege 
