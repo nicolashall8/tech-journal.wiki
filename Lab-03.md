@@ -5,17 +5,17 @@ The goal for this lab was to become more familiar with using Linux. Specifically
 ### Linux Commands Used: 
 * _pwd_ - shows the present working directory
 * _cd_ - change directory
-     cd .. - move around directories
-     cd ~ - moves to home directory
-* ls - lists files in a directory 
-     ls -l - shows a long list
-     ls -la - shows hidden files in a directory
-* man hier - manual page that shows each directory in the file hierarchy
-* mkdir - create a directory
-* sudo - grants temporary root privilege 
-* groups - shows the groups the user is assigned to
-* history | head -n 10 - shows last 10 commands used
-* cat - opens a file in a directory
+     _cd .._ - move around directories
+     _cd ~_ - moves to home directory
+* _ls_ - lists files in a directory 
+     _ls -l_ - shows a long list
+     _ls -la_ - shows hidden files in a directory
+* _man hier_ - manual page that shows each directory in the file hierarchy
+* _mkdir_ - create a directory
+* _sudo_- grants temporary root privilege 
+* _groups_ - shows the groups the user is assigned to
+* _history | head -n 10_ - shows last 10 commands used
+* _cat_ - opens a file in a directory
 
 ### How to add a DNS record
 1. Go to Server Manager
