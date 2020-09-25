@@ -14,10 +14,10 @@ DHCP operates on UDP ports 68 (for client) and 67 (for server)
 DHCP comes as a **client** and a **server**
 
 **There are four DHCP types: **
-_DHCPDiscover_ - Looks for a DHCP server
-_DHCPOffer_ - The DHCP server offers an address
-_DHCPRequest_ - The host requests to least the address
-_DHCPACK_ - DHCP server sends the IP addresses to the host
+1. _DHCPDiscover_ - Looks for a DHCP server
+2. _DHCPOffer_ - The DHCP server offers an address
+3. _DHCPRequest_ - The host requests to least the address
+4. _DHCPACK_ - DHCP server sends the IP addresses to the host
 
 ### Linux Commands Used: 
 * _ifconfig_ - shows network interface configuration
