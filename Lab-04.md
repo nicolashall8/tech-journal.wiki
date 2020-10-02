@@ -23,11 +23,16 @@ In this lab, I setup DHCP in CentOS so that I don't have to manually configure I
 
 * DNS shows up in wireshark in light blue packets with the DNS protocol. The packets are labeled with query info. 
 
-**Helpful Commands Used:**
+**Helpful (New) Commands Used:**
 
 default-lease-time (time in seconds); - This sets the default lease time of the assigned IP addresses. 
 
 max-lease-time (time in seconds); - This sets the maximum lease time of the assigned IP addresses. 
 
+ipconfig /release - releases current DHCP
+
+ipconfig /renew - renews DHCP info
+
+systemctl status dhcpd - checks the status of the DHCP service
 
 
