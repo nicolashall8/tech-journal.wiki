@@ -27,6 +27,8 @@ useradd - creates user
 
 > useradd (username) 
 
+> su (username) - switches between users
+
 passwd - creates password
 
 > passwd (user) - sets the password for specific user
