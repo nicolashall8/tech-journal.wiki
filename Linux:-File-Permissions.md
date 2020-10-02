@@ -1,4 +1,4 @@
-## Linux File Permissions
+
 
 ***
 chmod - changes permissions of a user / group / others
