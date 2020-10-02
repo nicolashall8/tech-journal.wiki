@@ -1,6 +1,6 @@
 ## DHCP 
 
-In this lab, I setup DHCP so that I don't have to manually configure IP addresses. 
+In this lab, I setup DHCP in CentOS so that I don't have to manually configure IP addresses. 
 
 ***
 
