@@ -15,3 +15,6 @@ This lab consisted of using active directory to create organizational units for 
 
 > gpupdate /force
 
+***
+
+
