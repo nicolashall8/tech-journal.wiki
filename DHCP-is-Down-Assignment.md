@@ -14,4 +14,6 @@
 7. Restart the server so that DHCP role is added
 8. Go to Windows Administrative Tools -> DHCP - to configure DHCP
 9. Add a new scope and put in proper IP ranges and other important network configurations
+10. Double check the workstation to make sure it's using DHCP and not static configurations
+11. If working properly, the workstation will be able to connect and show up in the DHCP tools folder
 
