@@ -12,8 +12,20 @@ The objective for this lab is to do the initial setup and configuration for this
 * Setup local user admin account: Search bar -> lusrmgr.msc -> New User -> Add to admin group
 * Static network configuration: Adapter settings -> choose adapter -> properties -> IPv4 
 * IMPORTANT: Change DNS servers after ad01 is setup so that wks can join domain
+* Join wks01 to domain: system information -> about -> change domain
 
-**Server Core (AD01)**
+**Server Core Setup (AD01)**
+* sconfig - command that brings up configuration menu
+* Basic network configuration
+* Install AD: Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+* Install Forest: Install-ADDSForest -DomainName (domain name)
+
+
+
+
+
+
+
 
 
 
