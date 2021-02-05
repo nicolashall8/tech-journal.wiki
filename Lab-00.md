@@ -20,7 +20,10 @@ The objective for this lab is to do the initial setup and configuration for this
 * Install AD: Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 * Install Forest: Install-ADDSForest -DomainName (domain name)
 
-
+**3 Topics I want to Learn More About**
+1. Being able to use AD only from Server Core (learning more AD commands)
+2. From the lecture, learn more about unique linux distros
+3. How to automate certain configuration processes to save time
 
 
 
