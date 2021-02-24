@@ -18,3 +18,14 @@
 2. `cd test-firewall/`
 3. `echo "Testing EC2 Firewall" > index.html`
 4. `python3 -m http.server 9000` (listening on port 9000)
+
+## Creating Security Group Inbound Rule
+
+1. Click on intstance and go to details
+2. Click on the security group (ex: launch-wizard1)
+3. Edit inbound rules
+4. Add port and source information
+
+
+
+
