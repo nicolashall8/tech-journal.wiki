@@ -26,6 +26,12 @@
 3. Edit inbound rules
 4. Add port and source information
 
+## How to decrypt creds for Windows Server 2019 Instance
 
+1. Click on the Windows Server 2019 instance
+2. Go to Actions -> Security -> Get Windows password
+3. Browse and pick file path of the private key (.pem file downloaded during VM creation) or copy & paste key details into text box
+4. Click Decrypt Password
+5. RDP into Windows instance and use the proper creds
 
 
