@@ -34,4 +34,7 @@
 4. Click Decrypt Password
 5. RDP into Windows instance and use the proper creds
 
+## EC2 Lab Reflection
+
+This was my first time actually using AWS and it was pretty fun. The VM creation and management process is similar to vcenter so it was easy to learn quickly. It was cool to use a generated key pair for accessing the instances instead of just using passwords. This lab was a great introduction into the main features that AWS has to offer and I look forward to going more in depth with it in future labs. 
 
