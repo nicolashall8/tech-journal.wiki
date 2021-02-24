@@ -4,7 +4,7 @@
 2. EC2 (Launch a Virtual Machine)
 3. Pick a free tier instance
 4. Use default settings (Changing settings could result in more money charged)
-5. Create a new key pair, download, and keep in a safe place
+5. Create a new key pair, download .pem file, and keep in a safe place 
 
 ## Connecting to VM via SSH w/ private key
 
