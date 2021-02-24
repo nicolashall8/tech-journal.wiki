@@ -8,5 +8,5 @@
 
 ## Connecting to VM via SSH w/ private key
 
-Strengthen permissions for the key file on linux: `chmod 600 (key location)`
+* Strengthen permissions for the key file on linux: `chmod 600 (key location)`
 `ssh ec2-user@(ip address) -i (key location)`
