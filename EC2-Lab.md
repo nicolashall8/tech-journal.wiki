@@ -10,3 +10,11 @@
 
 * Strengthen permissions for the key file on linux: `chmod 600 (key location)`
 * `ssh ec2-user@(ip address) -i (key location)`
+
+## Setting up a Python HTTP server
+
+* Install python: `yum install python3`
+1. `mkdir test-firewall`
+2. `cd test-firewall/`
+3. `echo "Testing EC2 Firewall" > index.html`
+4. `python3 -m http.server 9000` (listening on port 9000)
