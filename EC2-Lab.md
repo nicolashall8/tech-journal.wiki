@@ -1,0 +1,12 @@
+## Creating a VM in EC2
+
+1. AWS Console
+2. EC2 (Launch a Virtual Machine)
+3. Pick a free tier instance
+4. Use default settings (Changing settings could result in more money charged)
+5. Create a new key pair, download, and keep in a safe place
+
+## Connecting to VM via SSH w/ private key
+
+Strengthen permissions for the key file on linux: `chmod 600 (key location)`
+`ssh ec2-user@(ip address) -i (key location)`
