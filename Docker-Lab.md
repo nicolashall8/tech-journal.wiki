@@ -1,4 +1,4 @@
-![](https://pbs.twimg.com/profile_images/1273307847103635465/lfVWBmiW_400x400.png)
+![](https://miro.medium.com/max/2560/1*9CnqScCEkVJlvOXXXzvwhg.jpeg)
 
 ## Initial Setup on Ubuntu
 
