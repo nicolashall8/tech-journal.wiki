@@ -1,4 +1,4 @@
-![](https://www.docker.com/sites/default/files/d8/2019-07/Moby-logo.png)
+![](https://cdn.iconscout.com/icon/free/png-256/docker-226091.png)
 
 ## Initial Setup on Ubuntu
 
