@@ -8,7 +8,7 @@ Give User Sudo Privileges: `usermod -aG sudo (username)`
 
 Disable Root SSH Login: `vi /etc/ssh/sshd_config`
 * Change to: `PermitRootLogin No`
-* Apply Changes: service ssh restart
+* Apply Changes: `service ssh restart`
 
 ### Network Setup on Ubuntu
 
