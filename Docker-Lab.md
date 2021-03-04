@@ -1,4 +1,5 @@
 ![](https://cdn.iconscout.com/icon/free/png-256/docker-226091.png)
+![](https://assets.ubuntu.com/v1/29985a98-ubuntu-logo32.png)
 
 ## Initial Setup on Ubuntu
 
