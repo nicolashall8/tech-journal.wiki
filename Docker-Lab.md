@@ -37,6 +37,19 @@ Create a Container of Ubuntu Image: `echo "Current Kernel is:$(uname -a)"`
 
 Print Out Kernel Version Used by Ubuntu Container: `docker run -it archlinux /bin/uname -a`
 
+Image, Application and Dependencies of a Python Web App: `docker run -d -P training/webapp python app.py`
+* -d is used to run the container in detached mode (allows it to run in the background)
+* -P is used to publish all ports
+
+Shows All Running Containers: `docker ps`
+
+Stop Running Container: `docker stop (container name)`
+
+
+
+
+
+
 
 
 
