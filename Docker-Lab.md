@@ -10,6 +10,10 @@ Disable Root SSH Login: `vi /etc/ssh/sshd_config`
 * Change to: `PermitRootLogin No`
 * Apply Changes: `service ssh restart`
 
+Check Ubuntu Version: `cat /etc/lsb-release`
+
+Check the Current Kernel Version: `echo "Current Kernel is:$(uname -a)"`
+
 ### Network Setup on Ubuntu
 
 Configure IP and Subnet Mask: `ifconfig eth0 0.0.0.0 netmask 255.255.255.0`
@@ -27,6 +31,12 @@ Check if Docker Installation is Working Properly: `docker run hello-world`
 ### Docker-Compose Commands
 
 Check Docker-Compose Version: `docker-compose --version`
+
+Docker Container Image Test: `docker run --rm archlinux:latest /bin/echo "HELLO"`
+* This command pulls down an archlinux based docker image, invokes it in a container, and runs /bin/echo "HELLO" before deleting the container.
+
+List of Downloaded Images on Docker Host: `docker images`
+
 
 
 
