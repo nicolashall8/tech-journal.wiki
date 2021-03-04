@@ -1,4 +1,4 @@
-![](https://i2.wp.com/www.primobonacina.com/wp-content/uploads/2014/12/docker-facebook1.png?fit=1200%2C628&ssl=1)
+![](https://pbs.twimg.com/profile_images/1273307847103635465/lfVWBmiW_400x400.png)
 
 ## Initial Setup on Ubuntu
 
