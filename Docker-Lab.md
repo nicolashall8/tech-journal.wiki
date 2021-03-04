@@ -1,3 +1,5 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.primobonacina.com%2Friverbed-why-do-developers-love-docker-slideshare%2F&psig=AOvVaw0DhO08W7YD58dbmUaS581R&ust=1614917422907000&source=images&cd=vfe&ved=0CAYQjRxqFwoTCOD02bDile8CFQAAAAAdAAAAABAQ)
+
 ## Initial Setup on Ubuntu
 
 Change Hostname: `vi /etc/hostname`
