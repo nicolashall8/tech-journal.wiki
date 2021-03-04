@@ -1,4 +1,4 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.primobonacina.com%2Friverbed-why-do-developers-love-docker-slideshare%2F&psig=AOvVaw0DhO08W7YD58dbmUaS581R&ust=1614917422907000&source=images&cd=vfe&ved=0CAYQjRxqFwoTCOD02bDile8CFQAAAAAdAAAAABAQ)
+![](https://i2.wp.com/www.primobonacina.com/wp-content/uploads/2014/12/docker-facebook1.png?fit=1200%2C628&ssl=1)
 
 ## Initial Setup on Ubuntu
 
