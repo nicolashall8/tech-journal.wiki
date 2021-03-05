@@ -1,23 +1,2 @@
-## Joomla and MYSQL
 
-Docker-compose.yml Config File:
 
-version: '3.1'
-
-services:
-  joomla:
-    image: joomla:latest
-    restart: always
-    links:
-      - joomladb:mysql
-    ports:
-      - 8080:80
-    environment:
-      JOOMLA_DB_HOST: joomladb
-      JOOMLA_DB_PASSWORD: root
-
-  joomladb:
-    image: mysql:latest
-    restart: always
-    environment:
-      MYSQL_ROOT_PASSWORD: root
