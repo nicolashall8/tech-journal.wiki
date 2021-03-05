@@ -1,4 +1,4 @@
-## Docker Project
+Docker Project
 
 For this project, I chose to use a MYSQL database and the application Joomla. Joomla is a web platform with a bunch of great extensions that you can add. I chose the file management and project management extensions just to test it out. 
 
