@@ -1,3 +1,7 @@
+### Assignment Overview
+
+GIT is an extremely helpful tool that allows me to easily store and upload configuration files and code to my repository. 
+
 ### Installing GIT
 
 * On Ubuntu: `apt install git-all` 
