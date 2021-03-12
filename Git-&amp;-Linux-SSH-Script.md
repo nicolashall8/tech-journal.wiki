@@ -29,7 +29,7 @@ Example: ~/tech-journal/SYS265/docker01
 
 * This script allows the user to enter the name of a desired username and allow them to ssh passwordless into docker01. 
 
-
+![git_script](https://user-images.githubusercontent.com/71106483/110877445-6de7f700-82a7-11eb-9f13-6f4f19ba331e.PNG)
 
 
 
