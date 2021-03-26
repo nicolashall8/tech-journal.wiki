@@ -14,8 +14,8 @@
 
 ### Adding Windows Domain Group to Sudoers
 
-* Open Sudoers Config File: visudo /etc/sudoers
+* Open Sudoers Config File: `visudo /etc/sudoers`
 
 * Add Entry at the Bottom: `%nicolas.local\\Domain\ Admins     ALL=(ALL) ALL`
 
-* Give Sudo Privilege to Domain Account: usermod -aG wheel nicolas.hall-adm
+* Give Sudo Privilege to Domain Account: `usermod -aG wheel nicolas.hall-adm`
