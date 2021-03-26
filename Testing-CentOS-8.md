@@ -1,3 +1,9 @@
+### Setting Static IP Using nmcli
+
+* `nmcli connection modify ens192 IPv4.address 10.0.5.234/24`
+
+* Restart Network Manager: `systemctl restart NetworkManager.service`
+
 ### Cockpit
 
 * Install Cockpit (Needed for CentOS 7): `yum install cockpit`
