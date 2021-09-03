@@ -5,7 +5,7 @@
 
 Change Hostname: `vi /etc/hostname`
 
-Add a New User: `useradd (username)` 
+Add a New User: `adduser (username)` 
 
 Give User Sudo Privileges: `usermod -aG sudo (username)`
 
