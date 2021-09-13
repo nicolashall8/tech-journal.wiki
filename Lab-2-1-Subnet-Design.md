@@ -21,4 +21,4 @@
 
 ### Configure interfaces in "ranges"
 * Configure VLAN Ports on Switch: `interface range FastEthernet 0/x-y` (Ex: (config) interface range FastEthernet 0/5-12)
-* Set VLAN Port Range: `switchport access vlan x` (Ex: (config-if-range) switchport access vlan 100)
+
