@@ -12,7 +12,8 @@
 ### Commands to create VLANS on switch
 * Create VLAN: `vlan (vlan #)` -> `name (vlan name)` (Ex: vlan 1 name Students)
 * Turn on IP routing on Switch: `ip routing` (Ex: (config) ip routing)
-* Set VLAN IP's on Routing Switch: `interface vlan (vlan# here)` & `ip address (ip address here) (subnet mask here)` (Ex:  
+* Set VLAN IP's on Routing Switch: `interface vlan (vlan# here)` & `ip address (ip address here) (subnet mask here)`
+* Important: after setting IP for VLAN 1, type `no shutdown` since it's disabled by default
 
 
 ### Setting access and trunk ports on switch
