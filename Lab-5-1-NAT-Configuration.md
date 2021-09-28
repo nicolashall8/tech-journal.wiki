@@ -13,4 +13,4 @@
 * Specify Interface `interface serial 0/0/0`
 * Define Outside NAT Interface `ip nat outside`
 * Create the Static Rule `ip nat inside source static (first IP) (second IP)`
-* Static Example `ip nat inside source static 10.0.0.2 50.0.0.1` allows 50.0.0.1 to be used as a route from 10.0.0.2
+* Static Example `ip nat inside source static 10.0.0.2 50.0.0.1` allows 50.0.0.1 to be used as a public IP
