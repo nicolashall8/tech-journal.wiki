@@ -6,6 +6,7 @@
 * Make sure core switches and router are connected through trunk ports
 * When pointing traffic to the DHCP server, make sure to use `ip helper-address (default gateway of DHCP server's VLAN)` Don't use the DHCP server's IP address
 * Use copper-cross over cables to connect the same devices together (example: switches)
+* When testing DHCP with PC's, make sure PC's are on the correct VLAN 
 
 ## Setting Up DNS Server
 * Enable DNS: Click on DNS server -> Services -> DNS -> Turn it On -> Add records by typing the desired hostname and the corresponding IP address
