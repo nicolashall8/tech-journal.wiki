@@ -6,3 +6,5 @@
 * Set the Access Rule that allows Inside IP addresses to be translated to outside IP addresses: `ip nat inside source list 1 pool test overload`
 * Verify PAT is Working: `ping (server IP)` or access web server via server IP through PC browser
 * Verify PAT connections by Showing NAT Table: `show ip nat translations`
+* Access Simulation Mode: Click on the stopwatch icon in the bottom right of packet tracer (next to Realtime)
+* Edit Packet/Protocol Filters: On the bottom left of the Simulation panel there is a button called `edit filters` click this and choose what filters you want to look for during the simulation
