@@ -1,3 +1,5 @@
+* NOTE: Anything in `()` must be substituted with a value
+ 
 ### Creating and Managing Access Lists
 * Standard Access Lists: `ip access-list standard (name)`
 * Extended Access Lists: `ip access-list extended (name)`
