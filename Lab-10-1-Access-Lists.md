@@ -16,6 +16,7 @@
 * The following commands are used when there are specified hosts
 * `permit (protocol) host (source IP) host (destination IP) [port]`
 * `deny (protocol) host (source IP) (destination IP) (wildcard mask) [port]`
+* By default there is a deny all rule set. You can use `permit any any` (for extended ACL) 
 
 
 ### Apply ACLs to an interface
