@@ -12,6 +12,7 @@
 * Set an Interface: `set interfaces ethernet ethX address IPADDRESS/MASK`
 * Set a Default Gateway: `set protocols static route 0.0.0.0/0 next-hop DEFAULTGATEWAY`
 * Set DNS: `set system name-server NAMESERVERIPADDRESS`
+***
 
 ### Configure NAT (Example Steps)
 1. Set the Description: `set nat source rule 10 description "NAT FROM DMZ to WAN"`
@@ -19,9 +20,13 @@
 3. Set the Network Address: `set nat source rule 10 source address 172.16.50.0/29`
 4. Set the NAT Translation: `set nat source rule 10 translation address masquerade`
 5. `commit` & `save`
+***
 
 ### Configure DNS Forwarding (Example Steps)
-
+1. Set the DNS Listen Address: `set service dns forwarding listen-address 172.16.50.2`
+2. Allow DMZ IP Range to Use DNS Forwarding: `set service dns forwarding allow-from 172.16.50.0/29`
+3. Enable DNS Forwarding: `set service dns forwarding system`
+4. `commit` & `save`
 
 
 
