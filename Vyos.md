@@ -5,20 +5,20 @@
 4. Save Changes: `save`
 ***
 
-Set System Hostname: `set system host-name fw01-nicolas`
-Show Current Interfaces: `show interfaces`
-Delete an Interface (Example): `delete interfaces ethernet eth0 address dhcp`
-Set a Description for an Interface (Example): `set interfaces ethernet eth0 description SEC350-WAN`
-Set an Interface: `set interfaces ethernet ethX address IPADDRESS/MASK`
-Set a Default Gateway: `set protocols static route 0.0.0.0/0 next-hop DEFAULTGATEWAY`
-Set DNS: `set system name-server NAMESERVERIPADDRESS`
+* Set System Hostname: `set system host-name fw01-nicolas`
+* Show Current Interfaces: `show interfaces`
+* Delete an Interface (Example): `delete interfaces ethernet eth0 address dhcp`
+* Set a Description for an Interface (Example): `set interfaces ethernet eth0 description SEC350-WAN`
+* Set an Interface: `set interfaces ethernet ethX address IPADDRESS/MASK`
+* Set a Default Gateway: `set protocols static route 0.0.0.0/0 next-hop DEFAULTGATEWAY`
+* Set DNS: `set system name-server NAMESERVERIPADDRESS`
 
 ### Configure NAT (Example Steps)
 1. Set the Description: `set nat source rule 10 description "NAT FROM DMZ to WAN"`
 2. Set the Interface: `set nat source rule 10 outbound-interface eth0`
 3. Set the Network Address: `set nat source rule 10 source address 172.16.50.0/29`
 4. Set the NAT Translation: `set nat source rule 10 translation address masquerade`
-5 
+5. `commit` & `save`
 
 ### Configure DNS Forwarding (Example Steps)
 
