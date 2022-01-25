@@ -8,4 +8,10 @@
 ### For Syslog Client
 * Create a configuration file in /etc/rsyslog.d (Example): `vi /etc/rsyslog.d/sec350.conf`
 * In the new configuration file, add this line: `user.notice @172.16.50.5`
+* This line allows only UDP (@ = UDP, @@ = TCP) to be sent to the remote syslog server, which is 172.16.50.5
 * Save the file and restart rsyslog: `systemctl restart rsyslog`
+
+### Test Rsyslog Messaging Between Client and Server
+* On the Server: `tail -f /var/log/messages`
+* On the Client: `logger -t test TESTFROMCLIENTTOSERVER`
+* The message should appear on the server logs 
