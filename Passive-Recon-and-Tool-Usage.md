@@ -1,5 +1,11 @@
 * **Passive Reconnaissance**: Collecting information about a target without giving yourself away
 * **Open Source Intelligence (OSINT)**: collecting data about a target using publicly available sources
+* **Passive Reconnaissance Tools**:
+* https://www.netcraft.com/ 
+* https://archive.org/
+* https://www.exploit-db.com/google-hacking-database
+
+
 
 ### Passive Recon Example
 * **Target:** Hint Water, https://www.drinkhint.com/
@@ -26,4 +32,3 @@ Marty Nagle Vice President of National Accounts    marty@drinkhint.com
 
 Tuyen Le IT/Internet Support 
 
-*
