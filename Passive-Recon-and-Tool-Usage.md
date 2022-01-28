@@ -1,3 +1,4 @@
+* **Passive Reconnaissance**: Collecting information about a target without giving yourself away
 * **Open Source Intelligence (OSINT)**: collecting data about a target using publicly available sources
 
 ### Passive Recon Example
