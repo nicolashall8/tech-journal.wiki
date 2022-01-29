@@ -1,7 +1,7 @@
 ### Bash Oneliners 
 * Ping a range of IPs and output the results of up IPs into a file:
 
-`for ip_part in $(seq 2 50); do ping -c 1 -W 1 "10.0.5.$ip_part" | grep "bytes from" | awk '{print }' | sed 's/://' | tee -a sweep.txt; done`
+`for ip_part in $(seq 2 50); do ping -c 1 -W 1 "10.0.5.$ip_part" | grep "bytes from" | awk '{print $4}' | sed 's/://' | tee -a sweep.txt; done`
 
 * Use fping to ping a range of IPs and output the results of up IPs into a file:
 
