@@ -15,4 +15,7 @@
 
 * **-sn** does a ping only scan, disables the port scan
 * `sudo nmap -sn IPADDRESS` 
-* Make sure to run nmap with sudo because results can be inaccurate
+* Remember to run nmap as sudo to make sure results are accurate
+
+### Reflection
+* Make sure to refer to journal entries from Scripting and Automation to get a refresh of bash and linux commands
