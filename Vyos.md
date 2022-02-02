@@ -40,7 +40,7 @@ On fw01:
 * Enable SSH: `set service ssh` 
 
 
-On rw01-nicolas:
+On rw01:
 * Create a hidden directory and modify privileges: `mkdir –p $HOME/.ssh` & `chmod 0700 $HOME/.ssh`
 * Generate the Keypair: `ssh-keygen`
 * Don't need a passphrase in this case and name can be sec350key
