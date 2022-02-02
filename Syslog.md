@@ -19,6 +19,8 @@ Test Rsyslog Messaging Between Client and Server
 * On the Client: `logger -t test TESTFROMCLIENTTOSERVER`
 * The message should appear on the server logs 
 
+***
+
 ### Forward Authentication Events
 On log01:
 * Modify the syslog config file: `sudo vi /etc/rsyslog.conf` & Comment out all lines for UDP and TCP syslog reception
@@ -28,6 +30,8 @@ On client (example web01-nicolas):
 * Modify the syslog configuration file: `sudo vi /etc/rsyslog.d/sec350.conf`
 * Add the line: `authpriv.* @172.16.50.5` This will forward all authorization events to the log server
 * Test: Try SSHing from rw01-nicolas to web01-nicolas. Make sure there is at least one failed attempt. On log01-nicolas, the failed attempt(s) should be recorded in a log under the following directory path: **/var/log/remote-syslog/web01-nicolas**. The log file will include the date and then the log type. Example: **2022.02.01.sshd.log**
+
+***
 
 ### Log Authpriv Messages
 On fw01:
