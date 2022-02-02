@@ -1,4 +1,4 @@
-### How to Make Changes in Vyos
+### How to Make Changes in VyOS
 1. Enter Configuration Mode: `configure`
 2. Make changes 
 3. Commit Any Changes done in Config mode: `commit`
@@ -36,11 +36,11 @@
 ***
 
 ### Setup SSH Between rw01 and fw01
-On fw01:
+On fw01-nicolas:
 * Enable SSH: `set service ssh` 
 
 
-On rw01:
+On rw01-nicolas:
 * Create a hidden directory and modify privileges: `mkdir –p $HOME/.ssh` & `chmod 0700 $HOME/.ssh`
 * Generate the Keypair: `ssh-keygen`
 * Don't need a passphrase in this case and name can be sec350key
