@@ -1,4 +1,4 @@
-### Setup Syslog
+## Setup Syslog
 For Syslog Server
 * Syslog traffic uses port 514 UDP and TCP
 * Enable Ports for Syslog Traffic: `firewall-cmd --permanent --add-port=514/tcp` & `firewall-cmd --permanent --add-port=514/udp`
@@ -18,3 +18,14 @@ Test Rsyslog Messaging Between Client and Server
 * On the Server: `tail -f /var/log/messages`
 * On the Client: `logger -t test TESTFROMCLIENTTOSERVER`
 * The message should appear on the server logs 
+
+### Log Authpriv Messages
+On fw01-nicolas:
+* Modify configuration to send authentication messages to log01-nicolas: `set system syslog host 172.16.50.5 facility authpriv level info`
+* Test: Logout of VyOS and do at least one failed login attempt. This failed login attempt will be recorded in a log that is sent to log01-nicolas. This log will be located in the following directory path: **/var/log/remote-syslog/fw01-nicolas/**. The log itself will be named something like: **2022.02.01.login.log**
+
+### Forward Authentication Events
+On client (example web01-nicolas): 
+* Modify the syslog configuration file: `sudo vi /etc/rsyslog.d/sec350.conf`
+* Add the line: `authpriv.* @172.16.50.5` This will forward all authorization events to the log server
+* Test: Try SSHing from rw01-nicolas to web01-nicolas. Make sure there is at least one failed attempt. On log01-nicolas, the failed attempt(s) should be recorded in a log under the following directory path: **/var/log/remote-syslog/web01-nicolas**. The log file will include the date and then the log type. Example: **2022.02.01.sshd.log**
