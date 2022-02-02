@@ -27,9 +27,22 @@
 2. Allow DMZ IP Range to Use DNS Forwarding: `set service dns forwarding allow-from 172.16.50.0/29`
 3. Enable DNS Forwarding: `set service dns forwarding system`
 4. `commit` & `save`
+***
 
 ### User Management
 * Change Password of a User: `set system login user [username] authentication plaintext-password [password]`
 * Create New User: `set system login user nicolas authentication plaintext-password password123` & `set system login user nicolas level admin`
 * Note: There are two user privilege levels in VyOS; operator and admin
+***
 
+### Setup SSH Between rw01 and fw01
+On fw01:
+* Enable SSH: `set service ssh` 
+
+
+On rw01-nicolas:
+* Create a hidden directory and modify privileges: `mkdir –p $HOME/.ssh` & `chmod 0700 $HOME/.ssh`
+* Generate the Keypair: `ssh-keygen`
+* Don't need a passphrase in this case and name can be sec350key
+* Copy the SSH Key to fw01: `cat ~/.ssh/id_rsa.pub | ssh nicolas@10.0.17.133 "mkdir -p ~/.ssh && touch ~/.ssh/authorized_keys && chmod -R go= ~/.ssh && cat >> ~/.ssh/authorized_keys"`
+* SSH into fw01: `ssh nicolas@10.0.17.133`
