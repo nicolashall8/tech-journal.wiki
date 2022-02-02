@@ -22,7 +22,7 @@ Test Rsyslog Messaging Between Client and Server
 ***
 
 ### Forward Authentication Events
-On log01:
+On log01-nicolas:
 * Modify the syslog config file: `sudo vi /etc/rsyslog.conf` & Comment out all lines for UDP and TCP syslog reception
 * Download the new syslog config file: `cd /etc/rsyslog.d/` & `wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec250.conf`
 * This new configuration file will dynamically create files based on hostname, data and process name. Uses UDP port 514 and dynamic template configuration called DynFile. 
@@ -34,6 +34,6 @@ On client (example web01-nicolas):
 ***
 
 ### Log Authpriv Messages
-On fw01:
+On fw01-nicolas:
 * Modify configuration to send authentication messages to log01-nicolas: `set system syslog host 172.16.50.5 facility authpriv level info`
 * Test: Logout of VyOS and do at least one failed login attempt. This failed login attempt will be recorded in a log that is sent to log01-nicolas. This log will be located in the following directory path: **/var/log/remote-syslog/fw01-nicolas/**. The log itself will be named something like: **2022.02.01.login.log**
