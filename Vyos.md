@@ -28,7 +28,8 @@
 3. Enable DNS Forwarding: `set service dns forwarding system`
 4. `commit` & `save`
 
-
-
-
+### User Management
+* Change password of a user: `set system login user [username] authentication plaintext-password [password]`
+* Create New User: `set system login user nicolas authentication plaintext-password password123` & `set system login user nicolas level admin`
+* Note: There are two user privilege levels in VyOS; operator and admin
 
