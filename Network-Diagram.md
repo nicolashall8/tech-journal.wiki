@@ -1,0 +1,1 @@
+![TechnicalDrawingNicolasHall drawio](https://user-images.githubusercontent.com/71106483/152084069-196b8d14-f904-4aef-b588-de61537091ae.png)
