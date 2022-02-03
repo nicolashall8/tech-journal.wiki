@@ -1,0 +1,57 @@
+## Installing Graylog
+* Install java: `sudo yum install java-<version_number>-openjdk-headless.x86_64`
+* Install pwgen (for later use): `sudo yum install epel-release` & `sudo yum install pwgen`
+
+### MongoDB
+* Create the repository file: `sudo vi /etc/yum.repos.d/mongodb-org.repo`
+* Repository file: (Enter link to file here)
+* Install MongoDB: `sudo yum install mongodb-org`
+* Configure MongoDB: 
+1. `sudo systemctl daemon-reload`
+2. `sudo systemctl enable mongod.service`
+3. `sudo systemctl start mongod.service`
+4. `sudo systemctl --type=service --state=active | grep mongod`
+
+### Elasticsearch 
+* Install Elastic GPG key: `rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch`
+* Create the repository file: `sudo vi /etc/yum.repos.d/elasticsearch.repo`
+* Repository file: (Enter link to file here)
+* Install Elasticsearch: `sudo yum install elasticsearch-oss`
+* Modify the Elasticsearch config file: `sudo tee -a /etc/elasticsearch/elasticsearch.yml > /dev/null <<EOT
+
+cluster.name: graylog
+
+action.auto_create_index: false
+
+EOT`
+* Configure Elasticsearch: 
+1. `sudo systemctl daemon-reload`
+2. `sudo systemctl enable elasticsearch.service`
+3. `sudo systemctl restart elasticsearch.service`
+4. `sudo systemctl --type=service --state=active | grep elasticsearch`
+
+### Graylog
+* Install Graylog repository: `sudo rpm -Uvh https://packages.graylog2.org/repo/packages/graylog-4.2-repository_latest.rpm`
+* Install Graylog: `sudo yum install graylog-server graylog-enterprise-plugins graylog-integrations-plugins graylog-enterprise-integrations-plugins`
+* Create a secret password: `sudo pwgen -N 1 -s 96`
+* Create a sha256 password: `echo -n "passwordhere" | sha256sum | cut -d" " -f1`
+* Go to Graylog server configuration file: `sudo vi /etc/graylog/server/server.conf`
+* Put the secret password in the **password_secret** field and the sha256 password in the **root_password_sha2** field
+* Change the http_bind_address field to: `http_bind_address=172.16.50.5:9000`
+* Configure Graylog: 
+1. `sudo systemctl daemon-reload`
+2. `sudo systemctl enable graylog-server.service`
+3. `sudo systemctl start graylog-server.service`
+4. `sudo systemctl --type=service --state=active | grep graylog`
+
+### SELinux Commands
+* SELinux is used by default on redhat (CentOS)
+* Allow the web server to access the network: `sudo setsebool -P httpd_can_network_connect 1`
+* If the previous command doesn't work try: `sudo semanage port -a -t http_port_t -p tcp 9000` & `sudo semanage port -a -t http_port_t -p tcp 9200`
+* Allow using MongoDB’s default port (27017/tcp): `sudo semanage port -a -t mongod_port_t -p tcp 27017`
+
+### Allow Firewall Rules
+* Add permanent port for TCP 9000: `sudo firewall-cmd --add-port=9000/tcp --permanent`
+* Reload Firewall: `sudo firewall-cmd --reload` 
+
+
