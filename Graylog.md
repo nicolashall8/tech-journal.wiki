@@ -15,7 +15,7 @@
 ### Elasticsearch 
 * Install Elastic GPG key: `rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch`
 * Create the repository file: `sudo vi /etc/yum.repos.d/elasticsearch.repo`
-* Repository file: (Enter link to file here)
+* Elasticsearch Repository file
 * Install Elasticsearch: `sudo yum install elasticsearch-oss`
 * Modify the Elasticsearch config file: `sudo tee -a /etc/elasticsearch/elasticsearch.yml > /dev/null <<EOT`
 
