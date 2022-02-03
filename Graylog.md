@@ -1,4 +1,4 @@
-## Installing Graylog
+# Installing Graylog
 * Install java: `sudo yum install java-<version_number>-openjdk-headless.x86_64`
 * Install pwgen (for later use): `sudo yum install epel-release` & `sudo yum install pwgen`
 
@@ -17,13 +17,14 @@
 * Create the repository file: `sudo vi /etc/yum.repos.d/elasticsearch.repo`
 * Repository file: (Enter link to file here)
 * Install Elasticsearch: `sudo yum install elasticsearch-oss`
-* Modify the Elasticsearch config file: `sudo tee -a /etc/elasticsearch/elasticsearch.yml > /dev/null <<EOT
+* Modify the Elasticsearch config file: `sudo tee -a /etc/elasticsearch/elasticsearch.yml > /dev/null <<EOT`
 
-cluster.name: graylog
+`cluster.name: graylog`
 
-action.auto_create_index: false
+`action.auto_create_index: false`
 
-EOT`
+`EOT`
+
 * Configure Elasticsearch: 
 1. `sudo systemctl daemon-reload`
 2. `sudo systemctl enable elasticsearch.service`
@@ -54,4 +55,21 @@ EOT`
 * Add permanent port for TCP 9000: `sudo firewall-cmd --add-port=9000/tcp --permanent`
 * Reload Firewall: `sudo firewall-cmd --reload` 
 
-
+# Configure Web01 Logsource
+* On rw01, use the web browser to navigate to Graylog web interface: `172.16.50.5:9000`
+* Setup syslog UDP: Go to Settings, System, and Inputs
+* In the Select Inputs field, find `Syslog UDP`
+* Include the following configuration setup:
+* `allow_override_date: true`
+* `bind_address: 0.0.0.0`
+* `expand_structured_data: false`
+* `force_rdns: false`
+* `number_worker_threads: 2`
+* `override_source: empty`
+* `port: 1514`
+* `recv_buffer_size: 262144`
+* `store_full_message: true`
+* On web01, change the config file to point to new ports: `sudo vi /etc/rsyslog.d/sec350.conf`
+* Add `:1514` to the end of the current IP addresses
+* Logger Test: logout and login to web01
+* Go to Graylog web interface, go to the syslog-udp input, scroll down and view all messages. There should be logs showing the login and logout of the user on web01.
