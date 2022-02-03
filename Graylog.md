@@ -4,7 +4,7 @@
 
 ### MongoDB
 * Create the repository file: `sudo vi /etc/yum.repos.d/mongodb-org.repo`
-* Repository file: (Enter link to file here)
+* MongoDB Repository file: https://github.com/nicolashall8/tech-journal/blob/master/SEC350/mongodb-org.repo
 * Install MongoDB: `sudo yum install mongodb-org`
 * Configure MongoDB: 
 1. `sudo systemctl daemon-reload`
@@ -15,7 +15,7 @@
 ### Elasticsearch 
 * Install Elastic GPG key: `rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch`
 * Create the repository file: `sudo vi /etc/yum.repos.d/elasticsearch.repo`
-* https://github.com/nicolashall8/tech-journal/blob/master/SEC350/elasticsearch.repo
+* Elasticsearch repo file: https://github.com/nicolashall8/tech-journal/blob/master/SEC350/elasticsearch.repo
 * Install Elasticsearch: `sudo yum install elasticsearch-oss`
 * Modify the Elasticsearch config file: `sudo tee -a /etc/elasticsearch/elasticsearch.yml > /dev/null <<EOT`
 
