@@ -3,3 +3,4 @@
 * `bash portscanner.sh targetips.txt tcpports.txt`
 * Single port NMAP scan: `sudo nmap IPHERE -p PORTNUMBER`
 * NMAP scan with limited discovery: `sudo nmap -Pn IPHERE -p PORTNUMBER`
+
