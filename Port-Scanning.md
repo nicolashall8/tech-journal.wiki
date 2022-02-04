@@ -5,7 +5,7 @@
 ## NMAP Flags and Syntax
 * -p :  specifies port
 * -sV : gives version information about open ports
-* --traceroute : gives traffic route information about each open port
+* --traceroute : gives traffic route information about the host being scanned
 * -n : ping scan, disables the port scan
 * -Pn : treats every hose as if its online
 * -O : OS detection
