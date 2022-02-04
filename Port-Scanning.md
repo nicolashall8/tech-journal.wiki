@@ -1,0 +1,1 @@
+* Recreate the bash script where it uses a list of target IPs and target TCP ports to scan: 
