@@ -13,3 +13,7 @@
 Make sure to run nmap scans with sudo
 
 ### Week 3
+* Assignment 3.1 helped me understand how to use PowerShell to gather DNS information about a specific target (or range of targets)
+* Assignment 3.2 gave me better understanding on how NMAP can be used with TCP and UDP ports. Also learned how to do zone transfers. 
+* **Class Activity 3.1 Reflection:** 
+* 
