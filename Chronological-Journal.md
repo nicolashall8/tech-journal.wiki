@@ -17,4 +17,5 @@ Make sure to run nmap scans with sudo
 * Assignment 3.2 gave me better understanding on how NMAP can be used with TCP and UDP ports. Also learned how to do zone transfers. 
 * **Class Activity 3.1 Reflection:** 
 * I improved my bash skills by working on/improving the scripts [portscanner2.sh](https://github.com/nicolashall8/tech-journal/blob/master/SEC335/Week%203/portscanner2.sh) and [dns-resolver.sh](https://github.com/nicolashall8/tech-journal/blob/master/SEC335/Week%203/dns-resolver.sh)
-* 
+* The nmap commands were pretty easy since there is a lot of documentation online that tells you exactly what each flag does. 
+* I realized how important commands like `grep` and `awk` are. Even after executing an nmap command for example, you still need to parse the results using these commands so that it's actually organized and readable. I need more practice with using `grep` and `awk` since it took me a while to implement them correctly. Also need to use `sed` and `cut` more when applicable. 
