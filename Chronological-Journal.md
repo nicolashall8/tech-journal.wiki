@@ -18,4 +18,5 @@ Make sure to run nmap scans with sudo
 * **Class Activity 3.1 Reflection:** 
 * I improved my bash skills by working on/improving the scripts [portscanner2.sh](https://github.com/nicolashall8/tech-journal/blob/master/SEC335/Week%203/portscanner2.sh) and [dns-resolver.sh](https://github.com/nicolashall8/tech-journal/blob/master/SEC335/Week%203/dns-resolver.sh)
 * The nmap commands were pretty easy since there is a lot of documentation online that tells you exactly what each flag does. 
+* First time doing a zone transfer which was cool
 * I realized how important commands like `grep` and `awk` are. Even after executing an nmap command for example, you still need to parse the results using these commands so that it's actually organized and readable. I need more practice with using `grep` and `awk` since it took me a while to implement them correctly. Also need to use `sed` and `cut` more when applicable. 
