@@ -1,0 +1,1 @@
+* Improve the port scanning script from lab 2.1, this time you need to be able to pass through a network prefix, and port. The goal is for it to scan for DNS through .1 to .254 of the network. [portscanner2.sh](https://github.com/nicolashall8/tech-journal/blob/master/SEC335/Week%203/portscanner2.sh)
