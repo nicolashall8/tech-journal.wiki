@@ -98,7 +98,7 @@ Useful commands to check firewall and zone configuration
 ***
 
 ### Debugging Firewall Blocks
-* The following commands will be an example of how to debug a firewall blocking a connection between WAN and DMZ
+* The following commands will be an example of how to debug a firewall blocking a connection from WAN to DMZ
 1. On fw01, view logs: `tail -f /var/log/messages | grep WAN`
 2. On the WAN machine, attempt to connect to a web server on DMZ: `curl http://172.16.50.3`
 3. The log should appear in fw01 containing something similar to `[WAN-to-DMZ-default-D]` as a name
