@@ -96,4 +96,4 @@ Create a firewall rule that allows established traffic back through the firewall
 3. The log should appear in fw01 containing something similar to `[WAN-to-DMZ-default-D]` as a name
 4. Some important things to note in this log are the destination address `DST` and the destination port `DPT`
 5. In this case, the destination address is the web server on DMZ trying to be reached from WAN and the port is 80
-6. This information helps me understand that a firewall rule needs to be created to allow HTTP traffic from WAN to DMZ. Refer to the guide above on how to create a Firewall Rule. 
+6. This information helps me understand that a firewall rule needs to be created to allow HTTP traffic from WAN to DMZ. Refer to the guide above on how to create a Firewall Rule that allows the web server's IP, port 80, and TCP protocol. 
