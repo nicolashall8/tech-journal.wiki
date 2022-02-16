@@ -48,10 +48,11 @@ On rw01-nicolas:
 * SSH into fw01: `ssh nicolas@10.0.17.133`
 ***
 
-### Change VyOS Version
+### How to Update VyOS
 * Add the VyOS iso that you want to use: `add system image [link to iso download]`
 * Go through default steps
 * Reboot VyOS: `reboot`
+***
 
 ### Network Firewalls
 * Associate firewall zones with interfaces: `set zone-policy zone [network] interface [interface]` Example: `set zone-policy zone LAN interface eth0`
@@ -75,4 +76,7 @@ Create a firewall rule that allows established traffic back through the firewall
 
 1. `set firewall name [firewall name] rule [rule number] action accept`
 2. `set firewall name [firewall name] rule [rule number] state established enable`
+***
+
+
 
