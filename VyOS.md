@@ -61,13 +61,18 @@ On rw01-nicolas:
 * `enable-default-log` enables logging of any connections being made on that network
 * Assign the created firewall to a zone: `set zone-policy zone [network] from [network] firewall name [firewall name]` Example: `set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ`
 * Create a firewall rule: `set firewall name [firewall name] rule [rule number]` 
-* Firewall rule example: 
+
+Firewall rule example:
+ 
 1. `set firewall name LAN-to-MGMT rule 15 action accept`
 2. `set firewall name LAN-to-MGMT rule 15 destination address 172.16.200.10`
 3. `set firewall name LAN-to-MGMT rule 15 protocol icmp`
+
 * This firewall rule allows ICMP connections to the log01 server (172.16.200.10) on MGMT from LAN
 * **Note:** Creating a firewall rule like this one doesn't ensure that the connection will be accepted. The connection returning back through the firewall will be blocked so that means an additional rule needs to be setup. 
-* Create a firewall rule that allows established traffic back through the firewall:
+
+Create a firewall rule that allows established traffic back through the firewall:
+
 1. `set firewall name [firewall name] rule [rule number] action accept`
 2. `set firewall name [firewall name] rule [rule number] state established enable`
 
