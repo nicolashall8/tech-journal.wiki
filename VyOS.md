@@ -54,7 +54,7 @@ On rw01-nicolas:
 * Reboot VyOS: `reboot`
 ***
 
-### Network Firewalls
+### Network Firewall Creation
 * Associate firewall zones with interfaces: `set zone-policy zone [network] interface [interface]` Example: `set zone-policy zone LAN interface eth0`
 * Create a basic firewall: `set firewall name [firewall name] default-action drop` & `set firewall name [firewall name] enable-default-log` 
 * Some examples of firewall names are: `LAN-to-MGMT`, `WAN-to-DMZ`, `DMZ-to-WAN`
@@ -62,6 +62,10 @@ On rw01-nicolas:
 * `enable-default-log` enables logging of any connections being made on that network
 * Assign the created firewall to a zone: `set zone-policy zone [network] from [network] firewall name [firewall name]` Example: `set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ`
 * Create a firewall rule: `set firewall name [firewall name] rule [rule number]` 
+* Firewall rule that accepts connections: `set firewall name [firewall name] rule [rule number] action accept`
+* Specify if connections can be made only to/from a specific IP: `set firewall name [firewall name] rule [rule number] destination address [IP address]`
+* Specify only allow connections from a certain port: `set firewall name [firewall name] rule [rule number] destination port [port number]`
+* Specify a certain protocol: `set firewall name [firewall name] rule [rule number] protocol [protocol name]`
 
 Firewall rule example:
  
@@ -78,5 +82,11 @@ Create a firewall rule that allows established traffic back through the firewall
 2. `set firewall name [firewall name] rule [rule number] state established enable`
 ***
 
-
-
+### Debugging Firewall Blocks
+* The following commands will be an example of how to debug a firewall blocking a connection between WAN and DMZ
+1. On fw01, view logs: `tail -f /var/log/messages | grep WAN`
+2. On the WAN machine, attempt to connect to a web server on DMZ: `curl http://172.16.50.3`
+3. The log should appear in fw01 containing something similar to `[WAN-to-DMZ-default-D]` as a name
+4. Some important things to note in this log are the destination address `DST` and the destination port `DPT`
+5. In this case, the destination address is the web server on DMZ trying to be reached from WAN and the port is 80
+6. This information helps me understand that a firewall rule needs to be created to allow HTTP traffic from WAN to DMZ. Refer to the guide above on how to create a Firewall Rule. 
