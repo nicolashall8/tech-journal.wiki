@@ -46,3 +46,28 @@ On rw01-nicolas:
 * Don't need a passphrase in this case and name can be sec350key
 * Copy the SSH Key to fw01: `cat ~/.ssh/id_rsa.pub | ssh nicolas@10.0.17.133 "mkdir -p ~/.ssh && touch ~/.ssh/authorized_keys && chmod -R go= ~/.ssh && cat >> ~/.ssh/authorized_keys"`
 * SSH into fw01: `ssh nicolas@10.0.17.133`
+***
+
+### Change VyOS Version
+* Add the VyOS iso that you want to use: `add system image [link to iso download]`
+* Go through default steps
+* Reboot VyOS: `reboot`
+
+### Network Firewalls
+* Associate firewall zones with interfaces: `set zone-policy zone [network] interface [interface]` Example: `set zone-policy zone LAN interface eth0`
+* Create a basic firewall: `set firewall name [firewall name] default-action drop` & `set firewall name [firewall name] enable-default-log` 
+* Some examples of firewall names are: `LAN-to-MGMT`, `WAN-to-DMZ`, `DMZ-to-WAN`
+* `default-action drop` makes it so any connection is immediately dropped. This can be changed later when specific firewall rules are made. 
+* `enable-default-log` enables logging of any connections being made on that network
+* Assign the created firewall to a zone: `set zone-policy zone [network] from [network] firewall name [firewall name]` Example: `set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ`
+* Create a firewall rule: `set firewall name [firewall name] rule [rule number]` 
+* Firewall rule example: 
+1. `set firewall name LAN-to-MGMT rule 15 action accept`
+2. `set firewall name LAN-to-MGMT rule 15 destination address 172.16.200.10`
+3. `set firewall name LAN-to-MGMT rule 15 protocol icmp`
+* This firewall rule allows ICMP connections to the log01 server (172.16.200.10) on MGMT from LAN
+* **Note:** Creating a firewall rule like this one doesn't ensure that the connection will be accepted. The connection returning back through the firewall will be blocked so that means an additional rule needs to be setup. 
+* Create a firewall rule that allows established traffic back through the firewall:
+1. `set firewall name [firewall name] rule [rule number] action accept`
+2. `set firewall name [firewall name] rule [rule number] state established enable`
+
