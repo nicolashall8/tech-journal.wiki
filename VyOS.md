@@ -48,6 +48,13 @@ On rw01-nicolas:
 * SSH into fw01: `ssh nicolas@10.0.17.133`
 ***
 
+### RIP Configuration
+* Enable RIP: `set protocols rip interface [interface name]`
+* Example: `set protocols rip interface eth2` eth2 is LAN
+* Share routes to other network: `set protocols rip network [network address]`
+* Example: `set protocols rip network 172.16.50.0/29` this is sharing routes with the DMZ (172.16.50.0/29)
+***
+
 ### How to Update VyOS
 * Add the VyOS iso that you want to use: `add system image [link to iso download]`
 * Go through default steps
