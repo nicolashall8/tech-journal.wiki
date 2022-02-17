@@ -93,6 +93,7 @@ Useful commands to check firewall and zone configuration
 * Check a firewall configuration: `show firewall name [firewall name]`
 * Check specific rule on a firewall: `show firewall name [firewall name] rule [rule number]`
 * Show all the zones: `show zone`
+* Show firewall info: `show firewall`
 
 [Network Firewalls 1 Reflection](https://github.com/nicolashall8/tech-journal/wiki/Lab-4.2-Network-Firewalls-1) 
 
