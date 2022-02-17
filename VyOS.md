@@ -95,6 +95,8 @@ Useful commands to check firewall and zone configuration
 * Show all the zones: `show zone`
 
 [Network Firewalls 1 Reflection](https://github.com/nicolashall8/tech-journal/wiki/Lab-4.2-Network-Firewalls-1) 
+
+See [fw01](https://github.com/nicolashall8/tech-journal/blob/master/SEC350/fw01configurationweek4.txt) and [fw-mgmt](https://github.com/nicolashall8/tech-journal/blob/master/SEC350/fw-mgmtconfigurationweek4.txt) VyOS configurations to see all the commands in action
 ***
 
 ### Debugging Firewall Blocks
