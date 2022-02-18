@@ -24,7 +24,7 @@ Make sure to run nmap scans with sudo
 ### Week 4
 * The Exploiting Cupcake activity was a good introduction into what it's like to go after a target machine.
 * This was good hands-on experience that helped reinforce some of the major concepts we've been learning in class. For example, we learn about the process of a penetration test and how the beginning requires a lot of reconnaissance before attacking a target. Then you move on to the fun stuff which is executing more nmap scans, commands to access the machine, and hopefully take advantage of vulnerabilities that arise. 
-* **Exploiting Cupcake Reflection:**
+* **[Exploiting Cupcake](https://github.com/nicolashall8/tech-journal/wiki/Exploiting-Cupcake) Reflection:**
 * I need to get better at using all the resources that I have available to me to my advantage. For example, after I did my first nmap scan of the target, I didn't really think of googling the versions of SSH and Apache. This is crucial because researching versions of services are key to finding vulnerabilities to access the target.
 * I struggled a little bit with the placement of some bash commands when using the nmap + shellshock script. There were also some syntax errors that I had to troubleshoot and figure out.
 * This activity taught me more about linux and some of the important directories that I should know. For example, the `/bin` directory is what contains the commands like `uname -a` (which shows the OS kernel version). And `/sbin` contains commands like `ifconfig`.
