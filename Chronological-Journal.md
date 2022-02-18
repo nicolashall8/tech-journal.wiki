@@ -30,3 +30,9 @@ Make sure to run nmap scans with sudo
 * This activity taught me more about linux and some of the important directories that I should know. For example, the `/bin` directory is what contains the commands like `uname -a` (which shows the OS kernel version). And `/sbin` contains commands like `ifconfig`.
 * Using hydra and searchsploit were cool tools to use when gaining access to the target
 * I also learned how useful it is to setup a quick python HTTP server so that you can transfer files over from the personal to target machine (using wget). 
+
+### Week 5
+* Lab 5.1 focused on password guessing. It showed me how to pull all words from a website (using `cewl`) and insert them into a wordlist text file. Using `rmangler` to turn those wordlists into potential passwords of the users. Then using `Hydra` once again to crack the passwords using the mangled wordlists. A new command `dirb` was used to figure out all hidden directories on the web server. 
+* **Lab 5.1 Password Guessing Reflection:**
+* When comparing what I learned to my personal passwords I would say that one of my passwords can be guessable by an attacker. It wouldn't be easy since I don't put information about myself online but it's possible to find. The good thing is that I tend to use unique passwords for each system/service/application I use. I can definitely improve the complexity of my passwords by adding unique characters etc. 
+
