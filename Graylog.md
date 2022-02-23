@@ -73,3 +73,7 @@
 * Add `:1514` to the end of the current IP addresses
 * Logger Test: logout and login to web01
 * Go to Graylog web interface, go to the syslog-udp input, scroll down and view all messages. There should be logs showing the login and logout of the user on web01.
+
+# Setup Windows Logging
+* Create a new `Beats` input and call it `winlogbeat`
+* Use the following configuration steps:
