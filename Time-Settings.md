@@ -22,7 +22,10 @@ Send time logs to Graylog
 * View the log on Graylog: Go to syslog-udp input > Go to Show Received Messages > Search for `datecheck`
 * The log should show the time converted to UTC
 
-### Windows: Syncing Time
+### Windows Server
+
+How to synchronize time:
+
 * In an admin PowerShell...
 * `w32tm /config /syncfromflags:manual /manualpeerlist:pool.ntp.org`
 * `net stop w32time`
