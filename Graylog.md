@@ -77,3 +77,33 @@
 # Setup Windows Logging
 * Create a new `Beats` input and call it `winlogbeat`
 * Use the following configuration steps:
+* `bind_address: 0.0.0.0`
+* `no_beats_prefix: false`
+* `number_worker_threads: 2`
+* `override_source: <empty>`
+* `port: 5044`
+* `recv_buffer_size: 1048576`
+* `tcp_keepalive: false`
+* `tls_cert_file: <empty>`
+* `tls_client_auth: disabled`
+* `tls_client_auth_cert_file: <empty>`
+* `tls_enable: false`
+* `tls_key_file: <empty>`
+* `tls_key_password:********`
+
+### Create a Sidecar
+* Go to `System` tab at the top and select `Sidecars`
+* Select `Create or reuse a token for the graylog-sidecar user`
+* Generate a new API token. Make sure to copy and paste it to a safe place!
+
+### Configure sidecar on mgmt01
+* Download sidecar: `wget https://github.com/Graylog2/collector-sidecar/releases/download/1.1.0/graylog_sidecar_installer_1.1.0-1.exe -o sidecar.exe`
+* Install sidecar using mgmt01 information and API token: `./sidecar.exe /S -SERVERURL=http://log01-nicolas:9000/api -APITOKEN= PUT API TOKEN HERE`
+* Register and Start the service:
+* `cd 'C:\Program Files\Graylog\sidecar\'`
+* `./graylog-sidecar.exe -service install`
+* `./graylog-sidecar.exe -service start`
+* Confirm mgmt01 has a running sidecar by going to the **Sidecars Overview** tab in Graylog. It should show the name of the sidecar and its status as **Running**. 
+
+### Create and Configure New Collector
+* 
