@@ -37,3 +37,20 @@ On client (example web01-nicolas):
 On fw01-nicolas:
 * Modify configuration to send authentication messages to log01-nicolas: `set system syslog host 172.16.50.5 facility authpriv level info`
 * Test: Logout of VyOS and do at least one failed login attempt. This failed login attempt will be recorded in a log that is sent to log01-nicolas. This log will be located in the following directory path: **/var/log/remote-syslog/fw01-nicolas/**. The log itself will be named something like: **2022.02.01.login.log**
+
+## Adjust Syslog on fw01 and fw-mgmt
+* Show syslog info: `Show system syslog host`
+
+Delete old syslog info:
+
+* `Delete system syslog host 172.16.50.5`
+* `Delete system syslog host 172.16.50.5 facility authpriv`
+* `Delete system syslog host 172.16.50.5 facility authpriv level info`
+
+Update syslog info:
+
+* `Set system syslog host 172.16.200.10 facility kern level debug`
+* `Set system syslog host 172.16.200.10 format octet-counted`
+* `Set system syslog host 172.16.200.10 port 1514`
+
+* Restart syslog: `Sudo systemctl restart rsyslog`
