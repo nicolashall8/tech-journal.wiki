@@ -61,7 +61,7 @@ On rw01-nicolas:
 * Reboot VyOS: `reboot`
 ***
 
-### Network Firewall Creation
+## Network Firewall Creation
 * Associate firewall zones with interfaces: `set zone-policy zone [network] interface [interface]` Example: `set zone-policy zone LAN interface eth0`
 * Create a basic firewall: `set firewall name [firewall name] default-action drop` & `set firewall name [firewall name] enable-default-log` 
 * Some examples of firewall names are: `LAN-to-MGMT`, `WAN-to-DMZ`, `DMZ-to-WAN`
@@ -108,3 +108,40 @@ See [fw01](https://github.com/nicolashall8/tech-journal/blob/master/SEC350/fw01c
 4. Some important things to note in this log are the destination address `DST` and the destination port `DPT`
 5. In this case, the destination address is the web server on DMZ trying to be reached from WAN and the port is 80
 6. This information helps me understand that a firewall rule needs to be created to allow HTTP traffic from WAN to DMZ. Refer to the guide above on how to create a Firewall Rule that allows the web server's IP, port 80, and TCP protocol. 
+
+### New Firewall Rules for Week 5
+
+Allow mgmt01 to SSH into web01
+
+* `set firewall name MGMT-to-LAN rule 10 action 'accept'`
+* `set firewall name MGMT-to-LAN rule 10 destination address '172.16.50.3'`
+* `set firewall name MGMT-to-LAN rule 10 destination port '22'`
+* `set firewall name MGMT-to-LAN rule 10 protocol 'tcp'`
+* `set firewall name MGMT-to-LAN rule 10 source address '172.16.200.11'`
+
+Allow fw01 to SSH into web01
+
+* `set firewall name LAN-to-DMZ rule 15 action 'accept'`
+* `set firewall name LAN-to-DMZ rule 15 destination address '172.16.50.3'`
+* `set firewall name LAN-to-DMZ rule 15 destination port '22'`
+* `set firewall name LAN-to-DMZ rule 15 protocol 'tcp'`
+
+Allow port 123/UDP (Network Time Protocol) for web01
+
+* `set firewall name DMZ-to-WAN rule 10 action 'accept'`
+* `set firewall name DMZ-to-WAN rule 10 destination port '123'`
+* `set firewall name DMZ-to-WAN rule 10 protocol 'udp'`
+* `set firewall name DMZ-to-WAN rule 10 source address '172.16.50.3'`
+
+On Web01, ensure this rule works by testing chrony
+
+* `sudo chronyc sources`
+* The numbers shouldn't be 0
+* If the numbers are 0, try restarting the service: `sudo systemctl restart chronyd`
+
+Ensure established traffic gets through on WAN-to-DMZ
+
+* `set firewall name WAN-to-DMZ rule 1 action 'accept'`
+* `set firewall name WAN-to-DMZ rule 1 state established 'enable'`
+
+
