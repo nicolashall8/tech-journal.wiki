@@ -106,4 +106,8 @@
 * Confirm mgmt01 has a running sidecar by going to the **Sidecars Overview** tab in Graylog. It should show the name of the sidecar and its status as **Running**. 
 
 ### Create and Configure New Collector
-* 
+* In the Collectors tab go to Configuration > Create Configuration
+* Make sure to specify in the Collector drop down menu: `winlogbeat on Windows`
+* Edit the config code to use the log01-nicolas host and only include Security event logs
+* To apply this collector with the sidecar, go to Collectors Administration, check winlogbeat, click on Configure tab on the right side, and select the created collector
+* Confirm security event logs are working by going to Graylog and searching: `gl2_source_collector:node ID here`
