@@ -6,6 +6,8 @@ Example Commands:
 * `cewl -d 1  -w frodowordlist.txt http://10.0.5.21/bios/frodo`
 * `cewl -d 1  -w pippinwordlist.txt http://10.0.5.21/bios/pippin`
 * `cewl -d 1  -w bilbowordlist.txt http://10.0.5.21/bios/bilbo`
+* `-d` is the depth
+* `-w` write the output to a file
 
 ### Use rsmangler to create potential password list
 
@@ -15,6 +17,15 @@ Example Commands:
 * `rsmangler –file frodolist.txt -x 12 -m 9 -l -s -e -i -p -u -a –output frodomangled.txt`
 * `rsmangler –file bilbolist.txt -x 12 -m 9 -l -s -e -i -p -u -a –output bilbomangled.txt`
 * `rsmangler –file samwiselist.txt -x 12 -m 9 -l -s -e -i -p -u -a –output samwisemangled.txt`
+* `-x` max word length
+* `-m` minimum word length
+* `-l` lower case
+* `-s` swap case of word
+* `-e` add ed to end of word
+* `-i` add ing to end of word
+* `-p` permutate all words
+* `-u` uppercase word
+* `-a` create acronym of word
 
 ### Find out hidden website directories
 
