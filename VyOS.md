@@ -144,7 +144,7 @@ Ensure established traffic gets through on WAN-to-DMZ
 * `set firewall name WAN-to-DMZ rule 1 action 'accept'`
 * `set firewall name WAN-to-DMZ rule 1 state established 'enable'`
 
-### Port Forwarding
+## Port Forwarding
 
 Allow SSH to jumpbox using NAT translation address of fw01 interface IP to jumpbox IP
 
