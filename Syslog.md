@@ -54,3 +54,9 @@ Update syslog info:
 * `Set system syslog host 172.16.200.10 port 1514`
 
 * Restart syslog: `Sudo systemctl restart rsyslog`
+
+## Send Authentication Events to GrayLog & Enable High Precision Timestamps
+* On jump-nicolas, add the file: sudo vi /etc/rsyslog.d/sec350.conf
+* The file contains: `auth,authpriv.* @172.16.200.10:1514;RSYSLOG_SyslogProtocol23Format`
+* There will be a comment in `/etc/rsyslog.conf` that says if you comment out a line it enables high precision timestamps
+* `sudo systemctl restart rsyslog.service`
