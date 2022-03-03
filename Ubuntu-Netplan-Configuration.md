@@ -1,0 +1,16 @@
+* Edit the config file: /etc/netplan 00-installer-config.yaml
+* The configuration file should look like this:
+
+Network:
+	Ethernets:
+		Ens160:
+			Dhcp4: false
+			Addresses:
+				- 172.16.50.4/29
+			Gateway4: 172.16.50.2
+			Nameservers:
+				Address: [172.16.50.2]
+	Version: 2
+
+* Sudo netplan try
+* Sudo netplan apply
