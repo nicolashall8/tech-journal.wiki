@@ -144,4 +144,14 @@ Ensure established traffic gets through on WAN-to-DMZ
 * `set firewall name WAN-to-DMZ rule 1 action 'accept'`
 * `set firewall name WAN-to-DMZ rule 1 state established 'enable'`
 
+### Port Forwarding
+
+Allow SSH to jumpbox using NAT translation address of fw01 interface IP to jumpbox IP
+
+* `set nat destination rule 15 description "SSH->JUMP"`
+* `set nat destination rule 15 destination port 22`
+* `set nat destination rule 15 inbound-interface eth0`
+* `set nat destination rule 15 translation address 172.16.50.4`
+* `set nat destination rule 15 translation port 22`
+
 
