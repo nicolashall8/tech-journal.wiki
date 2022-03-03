@@ -2,6 +2,7 @@
 * The configuration file should look like this:
 
 Network:
+
 	Ethernets:
 
 		Ens160:
