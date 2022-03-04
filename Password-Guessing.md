@@ -55,7 +55,7 @@ Example Commands:
 * `-t` flag determines number of threads being used. More = faster.
 * Notice users have different account structure (firstname.lastname) for accounts capable of SSH
 
-## Cracking Hashes
+# Cracking Hashes
 
 First you need to have root access which can be done using ssh account bruteforce using hydra
 
