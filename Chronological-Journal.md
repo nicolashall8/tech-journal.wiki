@@ -43,3 +43,4 @@ Make sure to run nmap scans with sudo
 * I thought JtR and Hashcat were both pretty easy to use. They both require a wordlist and an unshadow file which was just combing /etc/passwd and /etc/shadow files
 * I enjoyed learning how to "reengineer" this hashing process by using the method in python. 
 * The only challenge I faced in this lab is that I thought we had to get the passwords from the /seclists/Passwords/Common-Credentials directory. So I had a few unsuccessful JtR attempts before realizing I had to use a condensed version of rockyou.txt password list
+* This lab helped give me a new perspective on how passwords are converted into hashes and how those hashes can be cracked using tools like JtR and hashcat
