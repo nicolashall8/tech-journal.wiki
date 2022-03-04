@@ -36,3 +36,10 @@ Make sure to run nmap scans with sudo
 * **Lab 5.1 Password Guessing Reflection:**
 * When comparing what I learned to my personal passwords I would say that one of my passwords can be guessable by an attacker. It wouldn't be easy since I don't put information about myself online but it's possible to find. The good thing is that I tend to use unique passwords for each system/service/application I use. I can definitely improve the complexity of my passwords by adding more unique and random characters.
 * An important skill that I noticed is important is having a good feel for what may or may not be a potential password. When all the words were pulled out of each biography using the `cewl` command, I still had to narrow down those words into a smaller list of potential passwords. This exercise gave me more insight into what words (based on the target users' context) are capable of being or being a part of a password.
+
+### Week 6
+* Lab 6.1 was about cracking linux password hashes using `John the Ripper (JtR)` and `Hashcat`. 
+* I liked learning about how password hashes for each user can be found in `/etc/shadow`. And it was good to learn about the format of that file (username$id$salt$encryption). Also, I liked that we utilized the ID to find out what hashing algorithm was being used. 
+* I thought JtR and Hashcat were both pretty easy to use. They both require a wordlist and an unshadow file which was just combing /etc/passwd and /etc/shadow files
+* I enjoyed learning how to "reengineer" this hashing process by using the method in python. 
+* The only challenge I faced in this lab is that I thought we had to get the passwords from the /seclists/Passwords/Common-Credentials directory. So I had a few unsuccessful JtR attempts before realizing I had to use a condensed version of rockyou.txt password list
