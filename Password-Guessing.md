@@ -63,7 +63,7 @@ First you need to have root access which can be done using ssh account bruteforc
 * See the last 3 lines (users) in /etc/shadow: `cat /etc/shadow | tail -n 3`
 * `/etc/shadow` contains the users' salted+hashed passwords
 * Hashes are in the format of `$id$salt$encryption` The `$id` will tell you what hashing algorithm is being used
-* Example:
+* ID to Hash Example:
 
 $1 = MD5
 
