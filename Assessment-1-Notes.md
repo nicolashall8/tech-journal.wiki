@@ -20,7 +20,7 @@
 * set interfaces ethernet eth0 address '10.0.17.133/24'
 * set interfaces ethernet eth0 description 'SEC350-WAN'
 
-* set service ssh listen-address '10.0.17.133'
+* set service ssh listen-address '10.0.17.133' _**(allows to ssh into rw01 so you can copy and paste firewall config commands)**_
 
 * set interfaces ethernet eth1 address '172.16.50.2/29'
 * set interfaces ethernet eth1 description 'NICOLAS-DMZ'
