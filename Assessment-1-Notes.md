@@ -14,8 +14,14 @@
 
 * set interfaces ethernet eth2 address '172.16.150.2/24'
 * set interfaces ethernet eth2 description 'NICOLAS-LAN'
+
+* set service ssh listen-address '172.16.150.2'
+
 * set interfaces ethernet eth0 address '10.0.17.133/24'
 * set interfaces ethernet eth0 description 'SEC350-WAN'
+
+* set service ssh listen-address '10.0.17.133'
+
 * set interfaces ethernet eth1 address '172.16.50.2/29'
 * set interfaces ethernet eth1 description 'NICOLAS-DMZ'
 
@@ -34,8 +40,6 @@
 * set service dns forwarding listen-address '172.16.50.2'
 * set service dns forwarding listen-address '172.16.150.2'
 * set service dns forwarding system
-* set service ssh listen-address '0.0.0.0'
-* set service ssh listen-address '172.16.150.2'
 
 ## NAT Source Commands 
 
