@@ -3,6 +3,7 @@
 * Install nginx web server on Ubuntu: https://ubuntu.com/tutorials/install-and-configure-nginx#1-overview
 
 ### DHCP Server Notes
+* When editing `/etc/dhcp/dhcpd.conf`, "option routers" specifies the default gateway
 * 
 
 ### Passwordless SSH from Windows to Linux
