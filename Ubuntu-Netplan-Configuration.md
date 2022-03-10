@@ -1,6 +1,7 @@
 * Edit the config file: /etc/netplan/00-installer-config.yaml
 * The configuration file should look like this:
 
+* Make sure the `Network:` header below is included in the config file
 
  Network:
 
