@@ -6,7 +6,9 @@
 * Generate keypair using PowerShell: `ssh-keygen -t rsa -m PEM -b 4096`
 * Copy the public key from the Windows machine to the Linux machine
 
-### Fw01 Full Config Commands
+***
+
+## Fw01 Full Config Commands
 
 ## Interface Commands
 
