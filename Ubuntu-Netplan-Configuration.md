@@ -1,4 +1,4 @@
-* Edit the config file: /etc/netplan 00-installer-config.yaml
+* Edit the config file: /etc/netplan/00-installer-config.yaml
 * The configuration file should look like this:
 
 Network:
