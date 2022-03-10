@@ -2,7 +2,7 @@
 * The configuration file should look like this:
 
 
-Network:
+ Network:
 
 	Ethernets:
 
