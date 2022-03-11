@@ -44,3 +44,12 @@ Make sure to run nmap scans with sudo
 * I enjoyed learning how to "reengineer" this hashing process by using the method in python. 
 * The only challenge I faced in this lab is that I thought we had to get the passwords from the /seclists/Passwords/Common-Credentials directory. So I had a few unsuccessful JtR attempts before realizing I had to use a condensed version of rockyou.txt password list
 * This lab helped give me a new perspective on how passwords are converted into hashes and how those hashes can be cracked using tools like JtR and hashcat
+
+### Week 7
+* This week I exploited multiple services and used a password cracking method to gain access to the Pippin system and its account(s)
+* The main services that were exploited were FTP and the Web Server. MySQL was also exploited to get the username and password hash. 
+* It was a good learning experience to work with FTP because I haven't used it very much. I initially didn't know you could login to the FTP server as anonymous and with no password, so that took me a little bit to figure out. Navigating through the FTP server was just like a Linux box so that wasn't too bad.
+* I liked getting practice with using reverse shells to remotely execute commands on a server. 
+* It was good to review how to navigate within a mysql database as well since I haven't done that in a while. I had to google some of the commands like `use` and forgot I needed the `;` after each command
+* Cracking the password hash with hashcat took me a while to figure out. I think I was overthinking what parts of the hash needed to be changed before running it through the command. At first I was changing actual parts of the hash because the hint website had a shorter hash so I wasn't sure if I needed to shorten mine. I ended up removing the parts like the username and other unnecessary parts before the hash and that worked. 
+* Overall, this lab took a lot of problem solving like figuring out to upload a PHP reverse shell to the FTP server. And what parts to edit on the hash. 
