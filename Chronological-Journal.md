@@ -53,3 +53,12 @@ Make sure to run nmap scans with sudo
 * It was good to review how to navigate within a mysql database as well since I haven't done that in a while. I had to google some of the commands like `use` and forgot I needed the `;` after each command
 * Cracking the password hash with hashcat took me a while to figure out. I think I was overthinking what parts of the hash needed to be changed before running it through the command. At first I was changing actual parts of the hash because the hint website had a shorter hash so I wasn't sure if I needed to shorten mine. I ended up removing the parts like the username and other unnecessary parts before the hash and that worked. 
 * Overall, this lab took a lot of problem solving like figuring out to upload a PHP reverse shell to the FTP server. And what parts to edit on the hash. 
+
+### Week 9/10
+* After break I worked on a "floating" lab that I had several weeks to complete. I created a personal home pen testing lab on my host machine using VMWare workstation. 
+* I liked this lab because I learned some new things regarding VMWare workstation. I've never created different vmnets to separate a network on VMWare so it was cool to learn that. 
+* As far as VM creation, cloning, and snapshots, I already knew how to do most of that so it was good practice to do it again. 
+* The concept of creating Base VMs and copying them when needed was good to know and seems helpful down the line if things go wrong on lab VMs
+* It was good to get more practice with interface commands on VyOS and I learned how to setup DHCP services for the first time on VyOS
+* I liked learning how wireguard is setup and how it works between the endpoint and peers. 
+* Overall, I didn't struggle with anything because the commands and video walkthrough was pretty clear on this lab. I enjoyed creating a lab environment on my personal machine because I can test things for my classes or just on my free time
