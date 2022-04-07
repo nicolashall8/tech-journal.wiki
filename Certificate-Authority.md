@@ -11,7 +11,7 @@
 * Cert requests & signing is around half way down the page in the documentation linked above
 
 ### Adding trusted CA to Windows
-* Followed this guide: https://docs.druva.com/Knowledge_Base/inSync/How_To/How_to_add_the_CA_certificate_as_a_trusted_root_authority_on_a_Windows_device
+* Followed this guide for adding trusted CA cert: https://docs.druva.com/Knowledge_Base/inSync/How_To/How_to_add_the_CA_certificate_as_a_trusted_root_authority_on_a_Windows_device
 * On the CA server, use the command in this documentation to export the CA pub cert to put into Windows: https://manage.accuwebhosting.com/knowledgebase/1240/How-to-export-an-SSL-certificate-from-Apache-server.html
 * Transfer the CA pub cert to Windows
 
