@@ -54,7 +54,7 @@ Make sure to run nmap scans with sudo
 * Cracking the password hash with hashcat took me a while to figure out. I think I was overthinking what parts of the hash needed to be changed before running it through the command. At first I was changing actual parts of the hash because the hint website had a shorter hash so I wasn't sure if I needed to shorten mine. I ended up removing the parts like the username and other unnecessary parts before the hash and that worked. 
 * Overall, this lab took a lot of problem solving like figuring out to upload a PHP reverse shell to the FTP server. And what parts to edit on the hash. 
 
-### Week 9/10
+### Week 9
 * After break I worked on a "floating" lab that I had several weeks to complete. I created a personal home pen testing lab on my host machine using VMWare workstation. 
 * I liked this lab because I learned some new things regarding VMWare workstation. I've never created different vmnets to separate a network on VMWare so it was cool to learn that. 
 * As far as VM creation, cloning, and snapshots, I already knew how to do most of that so it was good practice to do it again. 
@@ -62,3 +62,9 @@ Make sure to run nmap scans with sudo
 * It was good to get more practice with interface commands on VyOS and I learned how to setup DHCP services for the first time on VyOS
 * I liked learning how wireguard is setup and how it works between the endpoint and peers. 
 * Overall, I didn't struggle with anything because the commands and video walkthrough was pretty clear on this lab. I enjoyed creating a lab environment on my personal machine because I can test things for my classes or just on my free time
+
+### Weevely Reflection
+* This week I used the kali tool called Weevely, which allows an attacker to create a php agent to upload to a target server. The attacker can then connect to the php agent and create a reverse shell on the target server. 
+* Something I learned is that other php reverse shells like simplebackdoor.php doesn't encrypt the data going from the server back to the attacker. This means the target can potentially monitor and see everything the attacker is doing.
+* Weevely encrypts traffic that goes from the target back to the attacker. The example used in the lab was to connect to the target via weevely and show the output of /etc/passwd during a wireshark capture. The contents of the TCP stream was encrypted where as with simplebackdoor.php, it was unencrypted. 
+* Overall, it was good to learn about how different reverse shells and tools can offer more or less secure services. 
