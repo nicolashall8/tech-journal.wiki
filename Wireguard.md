@@ -27,6 +27,9 @@ Endpoint = 10.0.17.133:51820
 
 ### Configuration Commands on Edge01
 
+* `set firewall name VPN-to-LAN default-action 'drop'`
+* `set firewall name VPN-to-LAN enable-default-log`
+
 * `set interfaces wireguard wg0 address '10.0.99.1/24'`
 * `set interfaces wireguard wg0 peer traveler-nicolas allowed-ips '10.0.99.100/32'`
 * `set interfaces wireguard wg0 peer traveler-nicolas public-key 'publickeygoeshere'`
@@ -51,6 +54,8 @@ Endpoint = 10.0.17.133:51820
 
 ### Firewall Configuration Commands for fw-mgmt
 
+* `set firewall name VPN-to-MGMT default-action 'drop'`
+* `set firewall name VPN-to-MGMT enable-default-log`
 * `set firewall name LAN-to-MGMT rule 25 action 'accept'`
 * `set firewall name LAN-to-MGMT rule 25 destination address '172.16.200.11'`
 * `set firewall name LAN-to-MGMT rule 25 destination port '3389'`
