@@ -12,7 +12,7 @@
 
 ### Adding trusted CA to Windows
 * Copied `ca.crt` from ca-nicolas to mgmt01-nicolas
-* This guide provides easy steps for adding a trusted root CA in Group Policy Management: https://docs.druva.com/Knowledge_Base/inSync/How_To/How_to_add_the_CA_certificate_as_a_trusted_root_authority_on_a_Windows_device
+* This guide provides easy steps for adding a trusted root CA using Group Policy Management: https://docs.druva.com/Knowledge_Base/inSync/How_To/How_to_add_the_CA_certificate_as_a_trusted_root_authority_on_a_Windows_device
 * Add the trusted CA cert in Google Chrome: `Settings` > `Security` > `Manage Certificates` > `Trusted Root Certification Authorities` > `Import`
 
 ### SSL/TLS Configuration for Nginx
