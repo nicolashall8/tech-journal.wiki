@@ -1,7 +1,7 @@
 * Rocky 8.5 (close to CentOS)
 * Used `nmtui` to do network and hostname config
 ### Local Firewall Commands
-* `firewall-cmd --permanent --zone=public --add-rich-rule='rule family=”ipv4” source address=”<management_server_ip>” service name=”ssh” accept'`
+* `firewall-cmd --permanent --zone=public --add-rich-rule='rule family=”ipv4” source address=”172.16.200.11” service name=”ssh” accept'`
 * `firewall-cmd --zone=public --permanent --remove-service=ssh`
 * Reload Firewall: `firewall-cmd --reload`
 * Check firewall: `firewall-cmd --list-all`
