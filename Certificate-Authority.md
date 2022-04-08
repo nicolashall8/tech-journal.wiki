@@ -11,11 +11,11 @@
 * Cert requests & signing is around half way down the page in the documentation linked above
 
 ### Adding trusted CA to Windows
-* Followed this guide for adding trusted CA cert: https://docs.druva.com/Knowledge_Base/inSync/How_To/How_to_add_the_CA_certificate_as_a_trusted_root_authority_on_a_Windows_device
-* On the CA server, use the command in this documentation to export the CA pub cert to put into Windows: https://manage.accuwebhosting.com/knowledgebase/1240/How-to-export-an-SSL-certificate-from-Apache-server.html
-* Transfer the CA pub cert to Windows
+* Copied `ca.crt` from ca-nicolas to mgmt01-nicolas
+* This guide provides easy steps for adding a trusted root CA in Group Policy Management: https://docs.druva.com/Knowledge_Base/inSync/How_To/How_to_add_the_CA_certificate_as_a_trusted_root_authority_on_a_Windows_device
+* Add the trusted CA cert in Google Chrome: `Settings` > `Security` > `Manage Certificates` > `Trusted Root Certification Authorities` > `Import`
 
 ### SSL/TLS Configuration for Nginx
 * Followed this documentation straight from nginx site: https://nginx.org/en/docs/http/configuring_https_servers.html
-* Edited the `sec350assessment` file on nginx-nicolas to include new listening port 443 and gave the locations of the ssl cert and key
+* Edited the `sec350assessment` file on nginx-nicolas to include new listening port 443 and gave the locations of the SSL cert and key
 
