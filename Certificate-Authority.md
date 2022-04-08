@@ -7,7 +7,7 @@
 * Check firewall: `firewall-cmd --list-all`
 
 ### CA Configuration, Cert Request, and Cert Signing
-* This guide has everything that was needed (except the last part about Revoking a Certificate): https://www.digitalocean.com/community/tutorials/how-to-set-up-and-configure-a-certificate-authority-ca-on-centos-8
+* This guide has everything that was needed (Followed everything up until the last part about revoking certs): https://www.digitalocean.com/community/tutorials/how-to-set-up-and-configure-a-certificate-authority-ca-on-centos-8
 * Cert requests & signing is around half way down the page in the documentation linked above
 
 ### Adding trusted CA to Windows
