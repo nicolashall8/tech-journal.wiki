@@ -1,4 +1,5 @@
 * Rocky 8.5 (close to CentOS)
+* Used `nmtui` to do network and hostname config
 ### Local Firewall Commands
 * `firewall-cmd --permanent --zone=public --add-rich-rule='rule family=”ipv4” source address=”<management_server_ip>” service name=”ssh” accept'`
 * `firewall-cmd --zone=public --permanent --remove-service=ssh`
@@ -6,7 +7,6 @@
 * Check firewall: `firewall-cmd --list-all`
 
 ### CA Configuration, Cert Request, and Cert Signing
-* Used `nmtui` to do network and hostname config
 * I followed everything in this guide (except the last part about Revoking a Certificate): https://www.digitalocean.com/community/tutorials/how-to-set-up-and-configure-a-certificate-authority-ca-on-centos-8
 * Cert requests & signing is around half way down the page in the documentation linked above
 
