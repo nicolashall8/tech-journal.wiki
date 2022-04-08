@@ -63,8 +63,15 @@ Make sure to run nmap scans with sudo
 * I liked learning how wireguard is setup and how it works between the endpoint and peers. 
 * Overall, I didn't struggle with anything because the commands and video walkthrough was pretty clear on this lab. I enjoyed creating a lab environment on my personal machine because I can test things for my classes or just on my free time
 
-### Weevely Reflection
+### Lab 8.1 Weevely Reflection
 * This week I used the kali tool called Weevely, which allows an attacker to create a php agent to upload to a target server. The attacker can then connect to the php agent and create a reverse shell on the target server. 
 * Something I learned is that other php reverse shells like simplebackdoor.php doesn't encrypt the data going from the server back to the attacker. This means the target can potentially monitor and see everything the attacker is doing.
 * Weevely encrypts traffic that goes from the target back to the attacker. The example used in the lab was to connect to the target via weevely and show the output of /etc/passwd during a wireshark capture. The contents of the TCP stream was encrypted where as with simplebackdoor.php, it was unencrypted. 
-* Overall, it was good to learn about how different reverse shells and tools can offer more or less secure services. 
+* Overall, this was a pretty straight forward lab and I didn't run into any major issues. it was good to learn about how different reverse shells and tools can offer more or less secure services. 
+
+### Lab 8.2 Reverse Shells Reflection
+* This lab went more in depth about reverse shells. I used different types of reverse shells like PHP, Python, and PowerShell. 
+* It was interesting to learn about how annoying `Windows Defender` can be for an attacker. It does a good job at picking up and blocking malicious code. I also learned how to turn Windows Defender off with a single PowerShell command. 
+* I liked getting more practice with using `netcat` and realized how good and easy it is to use when setting up a reverse shell. 
+* One thing I'll explore further on my own time is PowerShell reverse shells on Windows and more testing with what Windows Defender can do
+* Overall, I liked how PowerShell & Windows was incorporated into this lab. A lot of labs so far had to do with Linux targets so it was a good change of pace. I don't have any questions or concerns and didn't run into any issues during this lab. 
