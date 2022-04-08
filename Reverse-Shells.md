@@ -19,3 +19,5 @@
 
 * If the ATTACKERIP and ATTACKERPORT are both correct, go back to Kali netcat listener and there should be a new shell connection
 
+### Python Reverse Shell
+* One liner: 
