@@ -1,1 +1,1 @@
-![TechnicalDrawingNicolasHall drawio](https://user-images.githubusercontent.com/71106483/160064145-6b3240fc-ec96-4216-ae0a-82cd1c15ee9f.png)
+![TechnicalDrawingWeek10NicolasHall drawio (1)](https://user-images.githubusercontent.com/71106483/162587580-aa5c1528-9b79-48f7-ba48-ed9ec2f385a5.png)
