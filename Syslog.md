@@ -60,3 +60,7 @@ Update syslog info:
 * The file contains: `auth,authpriv.* @172.16.200.10:1514;RSYSLOG_SyslogProtocol23Format`
 * There will be a comment in `/etc/rsyslog.conf` that says if you comment out a line it enables high precision timestamps
 * `sudo systemctl restart rsyslog.service`
+
+## Enable Authentication Logging for edge01 and fw-mgmt
+* `set system syslog host 172.16.200.10 facility auth level all`
+* `set system syslog host 172.16.200.10 facility authpriv level all`
