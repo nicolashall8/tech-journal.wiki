@@ -1,5 +1,7 @@
 ## Linux Permissions Concepts
 * SUID: `Set owner User ID up on execution`
+* Apply SUID to a file: `sudo chmod u+s filename`
+* SUID allows any normal user to run a file (executable for example) as root
 * Linux Permissions on Files Example:
 ![linuxpermspic](https://user-images.githubusercontent.com/71106483/164378883-2f11ecf3-c002-44a5-bf3b-7e58cbde15e9.PNG)
 
