@@ -1,4 +1,25 @@
-## Gain a foothold on Nancurunir using Metasploit Example
+## Important Metasploit Commands
+
+* Start Metasploit: `sudo msfconsole`
+* Search for exploits on Metasploit database: `search (namehere)` Example: `search apache`
+* Use exploit found on Metasploit database: `use (exploitpathhere)` or `use (exploitIDNumber)` 
+* See all available payloads: `show payloads`
+* Start a session using the exploit and parameters: `exploit`
+* See syntax for adding parameters: `options`
+* Go out of the session while leaving it running: `background`
+* Show active sessions: `sessions -i`
+* Return to active session: `sessions -i (session ID Number)`
+
+Setting Parameters
+
+* `set RHOSTS (target IP)`
+* `set TARGETURI (target directory on the web server)`
+* `set LHOST (local listening IP or interface)`
+* `set LPORT (local listening port number)`
+* `set USERNAME (username)`
+* `set PASSWORD (password)`
+
+## Gain a foothold on Nancurunir using Metasploit (Example Steps)
 
 1. Start Metasploit
 
