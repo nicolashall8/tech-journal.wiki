@@ -53,3 +53,7 @@ Setting Parameters
 ![metasploitinteractionshell](https://user-images.githubusercontent.com/71106483/164751097-ca8be2ed-8a5e-4ad0-b067-4734f2a64e08.PNG)
 
 Note: more interactive shells can be found online and imported by typing it into the basic shell
+
+## Reflection
+
+This activity was my first introduction to Metasploit and I enjoyed it. The video tutorial from Mohammed helped me understand the basic and essential commands to run an exploit on an old target using Metasploit. I like how the syntax for Metasploit commands are easy to understand and remember. It's also much faster looking for exploits by searching for them in the Metasploit database compared to manually looking for them and researching online. The only part I struggled on for gaining a foothold on Nancurunir was that I forgot to add parameters for `USERNAME` and `PASSWORD`. I was getting an error but then I realized Metasploit needs `gandalf` credentials in order to get into `phpmyadmin` and use the exploit. Overall, the process of finding, implementing, and using exploits using Metasploit is much faster and easier compared to doing this all manually. 
