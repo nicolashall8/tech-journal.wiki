@@ -11,5 +11,5 @@
 * Change owner of a file: `sudo chown username file.txt`
 * Change group of a file: `sudo chgrp groupname file.txt`
 * Search Linux system for accessible SUID files: `find / -perm /4000 -maxdepth 5 2>/dev/null`
-* Search Linux system for a file with world writable permissions: `find /etc/ -perm -o+w -type f 2>/dev/null`
+* Search Linux system for accessible files with world writable permissions: `find /etc/ -perm -o+w -type f 2>/dev/null`
 * Commands ran in `/dev/null` leave no trace
