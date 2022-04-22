@@ -1,2 +1,26 @@
-Deliverable 3.  Document Metasploit usage to include Exploit selection, Payload selection and the other SET instructions required to get your exploits and metasploit sessions to work.  Reflect on this activity and compare the relative merits of exploiting with the frameworks as compared to your hand crafted exploits.
+## Gain a foothold on Nancurunir using Metasploit Example
 
+1. Start Metasploit
+![sudomsfconsole](https://user-images.githubusercontent.com/71106483/164750679-f33f4414-f671-4137-84c5-432112d9d258.PNG)
+
+2. Search for phpmyadmin exploits in the Metasploit database
+![metasploitsearch](https://user-images.githubusercontent.com/71106483/164750695-e86880b9-eef5-443d-8999-3cec90a9c13a.PNG)
+
+3. The exploit I used was #6, which is also found here: https://www.exploit-db.com/exploits/50457 
+![metasploituseexploit](https://user-images.githubusercontent.com/71106483/164750856-619434f8-6733-46ec-88d4-cc623404fac3.PNG)
+
+4. Setting parameters for the exploit
+![setparametersmetasploit](https://user-images.githubusercontent.com/71106483/164750875-85a0ca3a-72c7-4876-8bcd-3649a6f77dec.PNG)
+
+![metasploitsetusernameandpassword](https://user-images.githubusercontent.com/71106483/164750896-6e6b74dd-6aa6-40be-86d3-bf7ae56d0607.PNG)
+
+5. Activate the exploit
+![metasploitexploit](https://user-images.githubusercontent.com/71106483/164750936-1ff59937-ff29-48e6-a23b-77ba97b680fe.PNG)
+
+6. Verify active session
+![metasploitsession](https://user-images.githubusercontent.com/71106483/164751066-0cef7bef-459d-45f5-bed9-50ddc04b2afa.PNG)
+
+7. Start a shell and enter some commands on the target system
+![metasploitinteractionshell](https://user-images.githubusercontent.com/71106483/164751097-ca8be2ed-8a5e-4ad0-b067-4734f2a64e08.PNG)
+
+Note: more interactive shells can be found online and imported by typing it into the basic shell
