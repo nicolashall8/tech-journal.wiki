@@ -4,6 +4,10 @@
 * Search for exploits on Metasploit database: `search (namehere)` Example: `search apache`
 * Use exploit found on Metasploit database: `use (exploitpathhere)` or `use (exploitIDNumber)` 
 * See all available payloads: `show payloads`
+* Select a specific payload: `set payload (payload name or ID num)`
+
+Note: Using the default payload is a valid option as well
+
 * Start a session using the exploit and parameters: `exploit`
 * See syntax for adding parameters: `options`
 * Go out of the session while leaving it running: `background`
