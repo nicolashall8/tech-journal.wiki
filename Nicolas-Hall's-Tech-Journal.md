@@ -1,4 +1,3 @@
-# Nicolas Hall's Tech Journal
 
 ***
 
