@@ -1,4 +1,3 @@
-# Cracking Hashes
 
 First you need to have root access which can be done using ssh account bruteforce using hydra
 
