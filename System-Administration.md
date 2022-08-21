@@ -20,7 +20,7 @@
 
 [[Network Management]]
 
-[[Amazon EC2 Lab]]
+[[EC2 Lab]]
 
 [[Git and Linux SSH Script]]
 
