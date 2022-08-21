@@ -5,7 +5,7 @@
 [[Ethical Hacking and Penetration Testing]]
 
 
-[[Network & Security Controls]]
+[[Network and Security Controls]]
 
 
 
