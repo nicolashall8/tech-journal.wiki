@@ -16,6 +16,18 @@
 
 [[DHCP is Down Assignment]]
 
+[[DHCP Server Core Setup]]
+
+[[Network Management]]
+
+[[Amazon EC2 Lab]]
+
+[[Git and Linux SSH Script]]
+
+[[Testing CentOS 8]]
+
+[[AD GPO + Software Deploy]]
+
 [[Apache Lab]]
 
 [[Docker Lab]]
