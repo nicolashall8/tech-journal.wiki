@@ -12,6 +12,14 @@
 
 [[Lab 05: Active Directory Domain Services]]
 
+[[Assignment: SSH and Linux]]
+
+[[DHCP is Down Assignment]]
+
+[[Apache Lab]]
+
 [[Docker Lab]]
 
 [[Docker Project]]
+
+[[Automation and Ansible]]
