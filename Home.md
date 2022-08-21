@@ -2,7 +2,7 @@
 [[Network Protocols]]
 
 
-Ethical Hacking & Pen. Testing:  [[SEC-335-01]]
+[[Ethical Hacking and Penetration Testing]]
 
 
 Network & Security Controls:  [[SEC-350-02]]
