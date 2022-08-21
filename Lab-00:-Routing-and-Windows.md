@@ -1,4 +1,3 @@
-### Lab 00: Routing and Windows
 
 The objective for this lab is to do the initial setup and configuration for this virtual server environment. 
 
