@@ -1,4 +1,4 @@
-System Administration Final Project: https://github.com/nicolashall8/SYS265-Final-Project/wiki 
+[System Administration Final Project](https://github.com/nicolashall8/SYS265-Final-Project/wiki)
 
 [[Domain Setup]]
 
