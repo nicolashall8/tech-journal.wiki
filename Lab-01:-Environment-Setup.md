@@ -1,4 +1,3 @@
-# Environment Setup
 
 The goal of this lab was to become familiar with the virtual lab environment and configure it to the specified requirements. 
 * Configured a personal firewall using pfsense
