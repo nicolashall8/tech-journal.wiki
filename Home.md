@@ -1,5 +1,5 @@
 ***
-Network Protocols:  [[NET-330-02]]
+[[Network Protocols]]
 
 
 Ethical Hacking & Pen. Testing:  [[SEC-335-01]]
