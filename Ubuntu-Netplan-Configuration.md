@@ -19,7 +19,7 @@
 
 			Nameservers:
 
-				Address: [172.16.50.2]
+				Addresses: [172.16.50.2]
 
 	Version: 2
 
