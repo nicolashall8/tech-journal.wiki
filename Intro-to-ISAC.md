@@ -15,16 +15,16 @@ Can be one or multiple group of threat actors
 
 Can be a nation state sponsored group
 
-## Tactics, Techniques, and Procedures (TTP)
+* Tactics, Techniques, and Procedures (TTP)
 
-## Threat Intelligence (TI)
+* Threat Intelligence (TI)
 
-## Cyber Threat Intelligence (CTI)
+* Cyber Threat Intelligence (CTI)
 
-* Data needs context for it to turn into information. This can then be threat intelligence.
+Data needs context for it to turn into information. This can then be threat intelligence.
 
 
-APT Sources
+## APT Sources
 
 
 * https://docs.google.com/spreadsheets/u/1/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/pubhtml 
