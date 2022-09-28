@@ -1,3 +1,3 @@
-This is notes and documentation that I have taken while doing various challenges and courses on TryHackMe.com
+This is notes and documentation that I have made while completing interactive courses on tryhackme.com
 
 [[Cyber Defense Path]]
