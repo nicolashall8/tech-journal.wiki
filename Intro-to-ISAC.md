@@ -7,9 +7,13 @@
 * Advanced Persistent Threat (APT)
 
 
-* Long-term oriented attacks that tend to use common tactics (phishing, social engineering) to gain a foothold on the target system and/or network
-* Can be one or multiple group of threat actors
-* Can be a nation state sponsored group
+Long-term oriented attacks that tend to use common tactics (phishing, social engineering) to gain a foothold on the target system and/or network
+
+
+Can be one or multiple group of threat actors
+
+
+Can be a nation state sponsored group
 
 ## Tactics, Techniques, and Procedures (TTP)
 
