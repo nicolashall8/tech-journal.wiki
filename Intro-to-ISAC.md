@@ -1,10 +1,10 @@
 ## Information Sharing and Analysis Centers
 
 
-## Indicators of Compromise (IOC)
+* Indicators of Compromise (IOC)
 
 
-## Advanced Persistent Threat (APT)
+* Advanced Persistent Threat (APT)
 
 
 * Long-term oriented attacks that tend to use common tactics (phishing, social engineering) to gain a foothold on the target system and/or network
