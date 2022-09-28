@@ -1,4 +1,4 @@
-Task Manager
+## Task Manager
 * Shows running Windows processes, will need to select More Details
 
 * Type - Each process falls into 1 of 3 categories (Apps, Background process, or Windows process).
@@ -27,14 +27,14 @@ Task Manager
 * Tools like Process Hacker visualizes parent and child processes
 
 
-Command-line methods of showing running processes:
+## Command-line methods of showing running processes:
 * Tasklist
 * Get-process
 * Ps
 * Wmic
 
 
-System
+## System
 The PID for System process is always 4
 
 "The System process (process ID 4) is the home for a special kind of thread that runs only in kernel mode a kernel-mode system thread. System threads have all the attributes and contexts of regular user-mode threads (such as a hardware context, priority, and so on) but are different in that they run only in kernel-mode executing code loaded in system space, whether that is in Ntoskrnl.exe or in any other loaded device driver. In addition, system threads don't have a user process address space and hence must allocate any dynamic storage from operating system memory heaps, such as a paged or nonpaged pool."
@@ -46,7 +46,7 @@ What is user mode and kernel mode? https://docs.microsoft.com/en-us/windows-hard
 Process Hacker will confirm if processes are legit
 
 
-System > smss.exe
+### System > smss.exe
 Smss.exe - Session Manager Subsystem aka Windows Session Manager
 The first user-mode process that is started by the kernel
 
@@ -73,7 +73,7 @@ What processes does smss.exe start in Session 1?
 * Csrss.exe and winlogon.exe
 
 
-Csrss.exe
+### Csrss.exe
 * Responsible for making Windows API available to other processes
 * Mapping drive letters
 * Windows shutdown process
@@ -87,7 +87,7 @@ What is suspicious when looking at a process?
 * User is not SYSTEM
 
 
-Windows Initialization Process
+## Windows Initialization Process
 * Wininit.exe - responsible for launching  services.exe which is Service Control Manager
 * Launches lsass.exe which is Local Security Authority
 * Launches lsaiso.exe within Session 0 - critical Windows process that runs in the background with child processes
@@ -95,7 +95,7 @@ Windows Initialization Process
 * Process only appears if Credential Guard is enabled
 
 
-Services.exe (Service Control Manage) SCM
+### Services.exe (Service Control Manage) SCM
 * Handle system services by loading, interacting, starting/ending them
 * Has a database that can be queried using sc.exe in cmd
 * Info stored in Windows Registry in path: HKLM\System\CurrentControlSet\Services
@@ -114,7 +114,7 @@ What is normal for services.exe?
 
 
 
-Windows Registry
+## Windows Registry
 * Database that contains configuration settings for Windows OS
 * Can be used by the kernel, device drivers, services, user interfaces, security account manager, etc.
 * This can be altered using Windows Registry Editor
@@ -134,7 +134,7 @@ Absence of the -k parameter is also something to look for since this indicates o
 
 
 
-DLL - Dynamic Link Library
+## DLL - Dynamic Link Library
 * Library of code and data that can be used by more than one program at a time
 * Code reuse promotes efficient memory usage
 * Comdlg32 DLL performs common dialog box functions. Multiple programs can use this DLL for opening up dialog boxes
@@ -153,7 +153,8 @@ Process Orders
 Wininit.exe > services.exe > svchost.exe
 
 
-Winlogon.exe is a Windows logon process responsible for the CTL ALT DELETE key combo which prompts users for username and password info
+## Winlogon.exe 
+* is a Windows logon process responsible for the CTL ALT DELETE key combo which prompts users for username and password info
 * Handles Secure Attention Sequence (SAS)
 * Also loads user profile by loading the user’s NTUSER.DAT into HKCU (Windows Registry)
 * Also responsible for lock screen and screensaver
@@ -162,7 +163,7 @@ Winlogon.exe is a Windows logon process responsible for the CTL ALT DELETE key c
 
 
 
-Windows Explorer - explorer.exe
+## Windows Explorer - explorer.exe
 * Gives user access to files and folders, start menu, taskbar
 * Registry location: HKLM\Software\Microsoft\Windows NT\CurrentVersion\Winlogon\Shell
 * Many child processes spawn from explorer.exe
