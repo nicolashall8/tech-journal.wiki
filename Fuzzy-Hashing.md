@@ -32,4 +32,4 @@
 ## Reflection 
 
 
-A common technique that threat actors use is modifying their malicious file to change its hash. This makes it harder for analysts to find out what the malicious file is. Learning how to use fuzzy hashing tools like SSDeep is important because it automates the process of figuring out the code similarities of different malicious file samples. Although it doesn’t go in depth with the actual code, it provides an overall percentage of similarity which is a helpful step in the analysis process. 
+A common technique that threat actors use is modifying their malicious file to change its hash. This makes it harder for analysts to find out what the malicious file is. Learning how to use fuzzy hashing tools like SSDeep is important because it automates the process of figuring out the code similarities of different malicious file samples. Although it doesn’t go in depth with the actual code, it provides an overall percentage of similarity which is a helpful step in the static analysis process. 
