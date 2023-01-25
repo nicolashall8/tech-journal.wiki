@@ -1,6 +1,9 @@
 # Tech Journal
 
 ***
+[[Malware Analysis]]
+
+
 [[Advanced System Administration and IT Infrastructure]]
 
 
