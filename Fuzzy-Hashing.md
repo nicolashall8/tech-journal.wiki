@@ -12,7 +12,7 @@
 
 ## SSDeep
 
-* Read about it here: https://ssdeep-project.github.io/ssdeep/index.html
+* SSDeep Repo: https://github.com/ssdeep-project/ssdeep/releases
 * Generate fuzzy hashes with the first set of file samples: 
 
 ![command](https://user-images.githubusercontent.com/71106483/214457803-483a2118-4c4e-4024-bca5-e4a28836aff5.PNG)
