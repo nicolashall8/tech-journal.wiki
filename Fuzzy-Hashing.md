@@ -29,4 +29,4 @@ Objective: Determine the similarity between two different sets of malicious file
 ![fuzzyhash_compare_command_results](https://user-images.githubusercontent.com/71106483/214457919-36a3da58-4b67-4724-9b3d-090d0f749ab6.PNG)
 
 
-
+* As you can see, results show the similarity percentage between the different file samples. Although it doesn't show the actual code differences, this is a helpful tool during the static analysis process. 
