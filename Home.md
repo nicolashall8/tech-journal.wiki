@@ -2,7 +2,7 @@
 [[Malware Analysis]]
 
 
-[[Advanced System Administration and IT Infrastructure]]
+[[Advanced Systems Administration and IT Infrastructure]]
 
 
 [[Network Protocols]]
@@ -15,6 +15,7 @@
 
 
 [[System Administration]]
+
 
 [[TryHackMe]]
 
