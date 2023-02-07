@@ -42,7 +42,7 @@
 ![vcsa-installer10](https://user-images.githubusercontent.com/71106483/217370993-c19be01d-a629-4f9f-a626-c04fc5e543bf.PNG)
 
 
-## vCenter Configuration
+## Create datacenter and add ESXi to vCenter
 
 
 ![vcenter-interface](https://user-images.githubusercontent.com/71106483/217371201-0fddc615-bf75-4112-adaf-63e6a984df6e.PNG)
