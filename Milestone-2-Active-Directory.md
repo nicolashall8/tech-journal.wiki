@@ -1,9 +1,6 @@
 # Chronological Journal
 
 
-## 2/1/23
-
-
 * Downloaded Windows Enterprise & Windows Server 2019 ISOs from local file server (http://192.168.3.120:8000)
 * Uploaded ISOs to my ESXi datastore
 
