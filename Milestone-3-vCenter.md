@@ -1,6 +1,6 @@
 # Chronological Journal
 
-* Obtained VCSA ISO from local file server http://192.168.3.120:8000
+* Obtained `VCSA 8.0` ISO from local file server http://192.168.3.120:8000
 * Uploaded the ISO to my ESXi datastore
 * Mounted ISO to xubuntu-wan
 
