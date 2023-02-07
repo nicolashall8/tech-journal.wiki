@@ -38,7 +38,7 @@
 * DNS: `127.0.0.1`
 
 
-* The following commands were used to setup AD services using PowerShell
+* **The following commands were used to setup AD services using PowerShell**
 * `Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools`
 * `Install-ADDSForest -DomainName “nicolashall.local”`
 * `Get-WindowsFeature | where {($_.name -like “DNS”)}`
@@ -50,11 +50,22 @@
 * `Add-DHCPServerv4Scope -Name “Workstations” -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active`
 * `Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain nicolashall.local -DnsServer 10.0.17.4 -Router 10.0.17.2`
 * `Add-DhcpServerInDC -DnsName nicolashall.local -IpAddress 10.0.17.4`
+* `Add-DnsServerResourceRecordA -Name “vcenter” -ZoneName “nicolashall.local” -AllowUpdateAny -IPv4Address “10.0.17.3”`
+* `Add-DnsServerResourceRecordA -Name “super20-480-fw” -ZoneName “nicolashall.local” -AllowUpdateAny -IPv4Address “10.0.17.2”`
+* `Add-DnsServerResourceRecordA -Name “super20-xubuntu-wan” -ZoneName “nicolashall.local” -AllowUpdateAny -IPv4Address “10.0.17.3”`
+* `Add-DnsServerResourceRecordPtr -Name “3” -ZoneName “17.0.10.in-addr.arpa” -AllowUpdateAny -PtrDomainName “vcenter.nicolashall.local”`
+* `Add-DnsServerResourceRecordPtr -Name “100” -ZoneName “17.0.10.in-addr.arpa” -AllowUpdateAny -PtrDomainName “super20-xubuntu-wan.nicolashall.local”`
+* `Add-DnsServerResourceRecordPtr -Name “4” -ZoneName “17.0.10.in-addr.arpa” -AllowUpdateAny -PtrDomainName “dc1.nicolashall.local”`
+* `Add-DnsServerResourceRecordPtr -Name “2” -ZoneName “17.0.10.in-addr.arpa” -AllowUpdateAny -PtrDomainName “super20-480-fw.nicolashall.local”`
 
 
-* Adding a named privileged domain user
+* **Adding a named privileged domain user**
 * `New-ADUser -Name Nicolas -SamAccountName “nicolas-adm” -AccountPassword(Read-Host -AsSecureString “Input Password”) -Enabled $true`
 * `Add-ADGroupMember -Identity “Domain Admins” -Members nicolas-adm`
 
+
+* **Enable Remote Desktop**
+* `Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0`
+* `Enable-NetFirewallRule -DisplayGroup "Remote Desktop"`
 
 
