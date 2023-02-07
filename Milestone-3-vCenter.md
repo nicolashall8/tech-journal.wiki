@@ -54,3 +54,5 @@
 ![addhosttodatacenter](https://user-images.githubusercontent.com/71106483/217371347-90b6dceb-8d2d-4525-8cc0-bc8afea54667.PNG)
 
 
+![vcenter-esxi-added-to-datacenter](https://user-images.githubusercontent.com/71106483/217371747-966e04be-b313-4238-8945-76bad9f1ac46.PNG)
+
