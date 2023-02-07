@@ -28,11 +28,11 @@
 
 
 ### Domain Controller Setup
-* Hostname: `dc1`
-* IP Address: `10.0.17.4`
-* Subnet Mask: `255.255.255.0`
-* Default Gateway: `10.0.17.2`
-* DNS: `127.0.0.1`
+> * Hostname: `dc1`
+> * IP Address: `10.0.17.4`
+> * Subnet Mask: `255.255.255.0`
+> * Default Gateway: `10.0.17.2`
+> * DNS: `127.0.0.1`
 
 
 * **The following commands were used to setup AD services using PowerShell**
