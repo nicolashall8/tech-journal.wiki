@@ -40,3 +40,17 @@
 
 
 ![vcsa-installer10](https://user-images.githubusercontent.com/71106483/217370993-c19be01d-a629-4f9f-a626-c04fc5e543bf.PNG)
+
+
+## vCenter Configuration
+
+
+![vcenter-interface](https://user-images.githubusercontent.com/71106483/217371201-0fddc615-bf75-4112-adaf-63e6a984df6e.PNG)
+
+
+![vcenter-datacenter](https://user-images.githubusercontent.com/71106483/217371290-11eb4ab5-b539-445f-9282-35721464cbe6.PNG)
+
+
+![addhosttodatacenter](https://user-images.githubusercontent.com/71106483/217371347-90b6dceb-8d2d-4525-8cc0-bc8afea54667.PNG)
+
+
