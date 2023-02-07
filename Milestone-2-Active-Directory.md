@@ -30,5 +30,31 @@
 * From the ESXi interface, take a snapshot of the sysprep'd Windows Server called `Base`
 
 
-### 
+### Domain Controller Setup
+* Hostname: `dc1`
+* IP Address: `10.0.17.4`
+* Subnet Mask: `255.255.255.0`
+* Default Gateway: `10.0.17.2`
+* DNS: `127.0.0.1`
+
+
+* The following commands were used to setup AD services using PowerShell
+* `Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools`
+* `Install-ADDSForest -DomainName “nicolashall.local”`
+* `Get-WindowsFeature | where {($_.name -like “DNS”)}`
+* `Install-WindowsFeature DNS -IncludeManagementTools`
+* `Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile “10.0.17.4.in-addr.arpa.dns”`
+* `Install-WindowsFeature DHCP -IncludeManagementTools`
+* `Netsh dhcp add securitygroups`
+* `Restart-service dhcpserver`
+* `Add-DHCPServerv4Scope -Name “Workstations” -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active`
+* `Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain nicolashall.local -DnsServer 10.0.17.4 -Router 10.0.17.2`
+* `Add-DhcpServerInDC -DnsName nicolashall.local -IpAddress 10.0.17.4`
+
+
+* Adding a named privileged domain user
+* `New-ADUser -Name Nicolas -SamAccountName “nicolas-adm” -AccountPassword(Read-Host -AsSecureString “Input Password”) -Enabled $true`
+* `Add-ADGroupMember -Identity “Domain Admins” -Members nicolas-adm`
+
+
 
