@@ -75,9 +75,14 @@
   * `$linkedvm | Remove-VM`
   * This removes the super20-dc1.linked VM that was running in Get-VM. Be careful when removing VMs!
 
+* Create a script that automates the PowerCLI commands shown above
+  * [cloner.ps1](https://github.com/nicolashall8/tech-journal/blob/master/SYS480/cloner.ps1)
 
-
-
-
+* In vCenter, I created two folders to organize production and base VMs
+  * PROD
+  * BASEVM
+    
+* Prepared an Ubuntu Server for a base snapshot capture
+  * Used this resource: https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/
 
 
