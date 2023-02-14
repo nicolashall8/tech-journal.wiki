@@ -3,3 +3,5 @@
 [[Milestone 2 Active Directory]]
 
 [[Milestone 3 vCenter]]
+
+[[Milestone 4 vCenter AD Integration, PowerCLI, and Linked Clones]]
