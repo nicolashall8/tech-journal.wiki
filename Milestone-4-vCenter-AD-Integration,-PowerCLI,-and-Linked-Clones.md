@@ -54,7 +54,26 @@
 
     ![sso-complete](https://user-images.githubusercontent.com/71106483/218877623-820a1291-d6ac-41f7-ab44-ceca83102969.PNG)
 
-  
+## Milestone 4.2: PowerShell, PowerCLI, and Linked Clones
+
+* On Xubuntu-WAN, install dependencies for Ansible and PowerCLI
+  * Used [this source](https://greenmountaincyber.com/docs/topics/vmware/powercli/xubuntu-dependencies)
+* Connect to vCenter using powerCLI
+  * `$vcenter = “vcenter.nicolashall.local”`
+  * `Connect-VIServer -Server $vcenter`
+  * Test if connected: `Get-VM`
+* Create linked clone with PowerCLI 
+  * `$vm = Get-VM -Name super20-dc1`
+  * `$snapshot = Get-Snapshot -VM $vm -Name "Base"`
+  * `Get-VMHost`
+  * `$vmhost = Get-VMHost -Name "192.168.7.30"`  
+  * `Get-DataStore`
+  * `$ds = Get-DataStore -Name "datastore1-super20"`
+  * `$linkedClone = "{0}.linked" -f $vm.name`
+  * `$linkedvm = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -DataStore $ds`
+  * `$newvm = New-VM -Name "server.2019.gui.base" -VM $linkedvm -VMHost $vmhost -DataStore $ds`
+  * `$linkedvm | Remove-VM`
+  * This removes the super20-dc1.linked VM that was running in Get-VM. Be careful when removing VMs!
 
 
 
