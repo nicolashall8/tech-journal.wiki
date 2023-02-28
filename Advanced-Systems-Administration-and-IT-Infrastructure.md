@@ -5,3 +5,5 @@
 [[Milestone 3 vCenter]]
 
 [[Milestone 4 vCenter AD Integration, PowerCLI, and Linked Clones]]
+
+[[Milestone 5 Custom PowerShell Modules]]
