@@ -17,8 +17,6 @@
 [[System Administration]]
 
 
-[[TryHackMe]]
-
 
 
 
