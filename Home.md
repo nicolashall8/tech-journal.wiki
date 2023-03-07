@@ -1,6 +1,4 @@
 
-[[Malware Analysis]]
-
 
 [[Advanced Systems Administration and IT Infrastructure]]
 
