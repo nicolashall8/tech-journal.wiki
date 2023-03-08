@@ -4,7 +4,7 @@
 * The code for each PowerShell module demonstrated below can be found in the [code section of this repository](https://github.com/nicolashall8/tech-journal/blob/master/480-DevOps/modules/480-utils/480-utils.psm1)
 
 ## Get-IP
-* [This community forum](https://communities.vmware.com/t5/VMware-PowerCLI-Discussions/How-do-i-get-MAC-address-and-IP-in-a-format-i-can-use-in-a/td-p/1300060) helped me extract the IP address correctly from the VM elements
+* [This community forum](https://communities.vmware.com/t5/VMware-PowerCLI-Discussions/How-do-i-get-MAC-address-and-IP-in-a-format-i-can-use-in-a/td-p/1300060) helped me extract the IP address and MAC address correctly from the VM elements
 * Successful Get-IP of xubuntu-wan showing hostname, IP, and MAC address
 ![image](https://user-images.githubusercontent.com/71106483/223617299-f4cd7de5-ca41-4508-952a-9bd9cf1a9591.png)
 
