@@ -7,3 +7,5 @@
 [[Milestone 4 vCenter AD Integration, PowerCLI, and Linked Clones]]
 
 [[Milestone 5 Custom PowerShell Modules]]
+
+[[Milestone 6 Blue Network and VyOS Provisioning with Ansible]]
