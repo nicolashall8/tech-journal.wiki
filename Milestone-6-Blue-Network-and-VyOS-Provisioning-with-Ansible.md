@@ -1,6 +1,7 @@
 # Milestone 6.1: Get-IP and New-Network PowerShell Modules
 
 * I referenced the [PowerCLI official documentation](https://developer.vmware.com/powercli) when creating some of these custom PowerShell modules
+* The code for each PowerShell module demonstrated below can be found in the [code section of this repository](https://github.com/nicolashall8/tech-journal/blob/master/480-DevOps/modules/480-utils/480-utils.psm1)
 
 ## Get-IP
 * [This community forum](https://communities.vmware.com/t5/VMware-PowerCLI-Discussions/How-do-i-get-MAC-address-and-IP-in-a-format-i-can-use-in-a/td-p/1300060) helped me extract the IP address correctly from the VM elements
