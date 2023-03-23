@@ -9,3 +9,5 @@
 [[Milestone 5 Custom PowerShell Modules]]
 
 [[Milestone 6 Blue Network and VyOS Provisioning with Ansible]]
+
+[[Milestone 7 Deploying and Post Provisioning of BlueX Linux Servers]]
