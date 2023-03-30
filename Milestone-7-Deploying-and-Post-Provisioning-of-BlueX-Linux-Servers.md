@@ -73,3 +73,50 @@ You can see that each rocky VM has an IP address within the DHCP pool that was c
 
 ![rocky-vms-getIP](https://user-images.githubusercontent.com/71106483/227112919-139f5a9e-2ab9-4715-938f-5558c0b40dfc.PNG)
 
+# Milestone 7.3: Post Provisioning Rocky 1-3 with Ansible
+
+## Playbook Tasks:
+* Add a new .ssh directory if not there already
+* Create an authorized_keys file if not there already
+* Copy over the public key of the deployer machine to the authorized_keys file
+* Create sudoers dropin file
+* Create drop in entry in /etc/sudoers.d/480
+* Set the hostname
+* Add host to /etc/hosts file
+* Change network configuration using nmcli
+* Power cycle the machines
+
+
+Run the playbook: `ansible-playbook -i inventories/rocky-linux.yaml --ask-pass rocky-playbook.yml -K`
+
+
+Playbook: https://github.com/nicolashall8/tech-journal/blob/master/480-DevOps/ansible/rocky-playbook.yml
+
+
+Inventory File: https://github.com/nicolashall8/tech-journal/blob/master/480-DevOps/ansible/inventories/rocky-linux.yaml
+
+
+# Milestone 7.4: Post Provisioning Ubuntu 1-2 with Ansible
+
+## Playbook Tasks: `ansible-playbook -i inventories/ubuntu-linux.yaml --ask-pass ubuntu-playbook.yml -K`
+* * Add a new .ssh directory if not there already
+* Create an authorized_keys file if not there already
+* Copy over the public key of the deployer machine to the authorized_keys file
+* Create sudoers dropin file
+* Create drop in entry in /etc/sudoers.d/480
+* Set the hostname
+* Add host to /etc/hosts file
+* Change network configuration using a premade netplan template
+* Power cycle the machines
+
+
+Run the playbook: `ansible-playbook -i inventories/ubuntu-linux.yaml --ask-pass ubuntu-playbook.yml -K`
+
+
+Playbook: https://github.com/nicolashall8/tech-journal/blob/master/480-DevOps/ansible/ubuntu-playbook.yml
+
+
+Inventory file: https://github.com/nicolashall8/tech-journal/blob/master/480-DevOps/ansible/inventories/ubuntu-linux.yaml
+
+
+Netplan template: https://github.com/nicolashall8/tech-journal/blob/master/480-DevOps/ansible/files/ubuntu/ubuntu-netplan.j2
