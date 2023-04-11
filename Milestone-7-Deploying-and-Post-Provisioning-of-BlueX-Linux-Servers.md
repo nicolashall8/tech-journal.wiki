@@ -98,8 +98,8 @@ Inventory File: https://github.com/nicolashall8/tech-journal/blob/master/480-Dev
 
 # Milestone 7.4: Post Provisioning Ubuntu 1-2 with Ansible
 
-## Playbook Tasks: `ansible-playbook -i inventories/ubuntu-linux.yaml --ask-pass ubuntu-playbook.yml -K`
-* * Add a new .ssh directory if not there already
+## Playbook Tasks: 
+* Add a new .ssh directory if not there already
 * Create an authorized_keys file if not there already
 * Copy over the public key of the deployer machine to the authorized_keys file
 * Create sudoers dropin file
