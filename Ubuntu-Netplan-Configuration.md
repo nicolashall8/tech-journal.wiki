@@ -15,7 +15,9 @@
 
 				- 172.16.50.4/29
 
-			Gateway4: 172.16.50.2
+			Routes: 
+                            - to: default
+                              via: 172.16.50.2
 
 			Nameservers:
 
