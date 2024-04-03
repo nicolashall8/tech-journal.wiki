@@ -27,3 +27,4 @@
 
 * Sudo netplan try
 * Sudo netplan apply
+* NOTE: Keep the names of the headers (i.e. network) all lowercase, formatting of this wiki won't let me do lowercase.
